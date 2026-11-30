@@ -4,7 +4,7 @@
   <circle cx="56" cy="48" r="30" fill="#ffffff"/>
   <circle cx="56" cy="48" r="20" fill="#FF4500"/>
   <text x="104" y="42" font-size="30" font-weight="700" fill="#ffffff">Reddit Subreddit Database &amp; Audience Finder</text>
-  <text x="104" y="74" font-size="18" fill="#ffe3d6">Subscriber counts · categories · targeting data · zero auth</text>
+  <text x="104" y="74" font-size="18" fill="#ffe3d6">Subscriber counts · categories · targeting data · no account</text>
 
   <g>
     <rect x="40" y="150" width="252" height="140" rx="16" fill="#fff5f0" stroke="#FF4500" stroke-width="2"/>
@@ -17,9 +17,9 @@
 
   <g>
     <rect x="370" y="150" width="252" height="140" rx="16" fill="#fff5f0" stroke="#FF4500" stroke-width="2"/>
-    <text x="496" y="192" font-size="20" font-weight="700" fill="#1a1a1b" text-anchor="middle">2 · Auto-auth</text>
-    <text x="496" y="228" font-size="15" fill="#5b5b5b" text-anchor="middle">maintained session →</text>
-    <text x="496" y="250" font-size="15" fill="#5b5b5b" text-anchor="middle">fresh token</text>
+    <text x="496" y="192" font-size="20" font-weight="700" fill="#1a1a1b" text-anchor="middle">2 · It runs</text>
+    <text x="496" y="228" font-size="15" fill="#5b5b5b" text-anchor="middle">nothing to set up,</text>
+    <text x="496" y="250" font-size="15" fill="#5b5b5b" text-anchor="middle">no account to connect</text>
     <text x="496" y="276" font-size="14" fill="#2e9e57" text-anchor="middle" font-weight="700">no login needed</text>
   </g>
   <path d="M632 220 h56" stroke="#FF4500" stroke-width="3" marker-end="url(#a)"/>
@@ -27,9 +27,9 @@
   <g>
     <rect x="700" y="150" width="252" height="140" rx="16" fill="#fff5f0" stroke="#FF4500" stroke-width="2"/>
     <text x="826" y="192" font-size="20" font-weight="700" fill="#1a1a1b" text-anchor="middle">3 · Catalogue</text>
-    <text x="826" y="228" font-size="14" fill="#5b5b5b" text-anchor="middle">targeting/communities</text>
-    <text x="826" y="250" font-size="14" fill="#5b5b5b" text-anchor="middle">100/page + cursor</text>
-    <text x="826" y="276" font-size="14" fill="#878a8c" text-anchor="middle">pure HTTP, no browser</text>
+    <text x="826" y="228" font-size="14" fill="#5b5b5b" text-anchor="middle">every matching</text>
+    <text x="826" y="250" font-size="14" fill="#5b5b5b" text-anchor="middle">community, by size</text>
+    <text x="826" y="276" font-size="14" fill="#878a8c" text-anchor="middle">up to your limit</text>
   </g>
   <path d="M962 220 h56" stroke="#FF4500" stroke-width="3" marker-end="url(#a)"/>
 
