@@ -37,7 +37,7 @@
   <body>
     <main>
       <h1>Switching Reddit scrapers on Apify without rewriting your input</h1>
-      <p class="meta">By Muhamed Didović · tested on 30 November 2026 against build 0.0.94</p>
+      <p class="meta">By Muhamed Didović · tested on 30 November 2026 against build 0.0.98</p>
 
       <p class="lede">If you run <strong>Reddit Scraper Lite</strong> (<code>trudax/reddit-scraper-lite</code>) from a saved task, an n8n or Make workflow, or your own script, you can point the same input at <a href="https://apify.com/memo23/reddit-scraper">memo23/reddit-scraper</a> and it runs. This page lists which fields carry over, which are ignored, and the few places where the output differs, so you can test the switch in five minutes.</p>
 
@@ -115,6 +115,7 @@
       <ul>
         <li><strong>n8n and Make:</strong> open the Apify step, change the Actor to <code>memo23/reddit-scraper</code>, keep the input JSON. Dataset steps after it stay as they are.</li>
         <li><strong>API:</strong> replace the Actor ID in the run URL: <code>https://api.apify.com/v2/acts/memo23~reddit-scraper/runs</code>. The request body is your existing input.</li>
+        <li><strong>Ready-made n8n workflow:</strong> <a href="assets/n8n/reddit-brand-monitor.json">reddit-brand-monitor.json</a> searches Reddit for your keywords every morning and passes on only the posts it has not returned before. In n8n choose Import from File, add your Apify token as a Header Auth credential and set your keywords.</li>
         <li><strong>Saved tasks:</strong> create a task on the new Actor and paste the input in JSON mode.</li>
       </ul>
 
