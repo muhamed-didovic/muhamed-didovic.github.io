@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Switching Reddit scrapers on Apify without rewriting your input</title>
+    <meta name="description" content="How to point a saved Apify task, an n8n or Make workflow, or a script at memo23/reddit-scraper and keep the input you already use with Reddit Scraper Lite. Field-by-field map, what differs, and a five-minute test." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://muhamed-didovic.github.io/reddit-scraper-migration.html" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700&display=swap" />
+    <style>
+      :root { --ink: #212529; --muted: #6c757d; --line: #e3e6e8; --soft: #f4f6f6; --link: #1e8e4e; --accent: #f1c40f; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { font-size: 16px; }
+      body { color: var(--ink); font: 1em/1.6 Lato, sans-serif; background: #fff; }
+      main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+      h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 0.75rem; }
+      h2 { font-size: 1.3rem; margin: 2.25rem 0 0.6rem; padding-top: 0.25rem; border-top: 3px solid var(--accent); display: inline-block; }
+      p, ul, ol, table, pre { margin-bottom: 1rem; }
+      ul, ol { padding-left: 1.3rem; }
+      li { margin-bottom: 0.35rem; }
+      a { color: var(--link); }
+      .lede { font-size: 1.1rem; color: #343a40; }
+      .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+      .cta { display: inline-block; background: var(--ink); color: #fff; padding: 0.6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 700; margin: 0.25rem 0 1rem; }
+      .scroll { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { background: var(--soft); }
+      code { background: var(--soft); padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+      pre { background: var(--soft); padding: 0.9rem; border-radius: 4px; overflow-x: auto; font-size: 0.88rem; line-height: 1.45; }
+      pre code { background: none; padding: 0; }
+      .note { background: var(--soft); border-left: 4px solid var(--accent); padding: 0.75rem 0.9rem; margin-bottom: 1rem; }
+      footer { color: var(--muted); font-size: 0.9rem; margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Switching Reddit scrapers on Apify without rewriting your input</h1>
+      <p class="meta">By Muhamed Didović · tested on 30 November 2026 against build 0.0.92</p>
+
+      <p class="lede">If you run <strong>Reddit Scraper Lite</strong> (<code>trudax/reddit-scraper-lite</code>) from a saved task, an n8n or Make workflow, or your own script, you can point the same input at <a href="https://apify.com/memo23/reddit-scraper">memo23/reddit-scraper</a> and it runs. This page lists which fields carry over, which are ignored, and the few places where the output differs, so you can test the switch in five minutes.</p>
+
+      <a class="cta" href="https://apify.com/memo23/reddit-scraper">Open memo23/reddit-scraper on Apify</a>
+
+      <h2>The short version</h2>
+      <ol>
+        <li>Copy the input JSON of your current task.</li>
+        <li>Open <a href="https://apify.com/memo23/reddit-scraper">memo23/reddit-scraper</a>, switch the input to JSON, paste, and set a small limit such as <code>"maxPostCount": 5</code>.</li>
+        <li>Run it and compare one post row and one comment row with your old output, using the table of differences below.</li>
+        <li>Change the Actor ID in your workflow or script. Nothing else has to move.</li>
+      </ol>
+
+      <h2>An input that runs on both</h2>
+      <p>This is the input I used for the test. It returned 4 posts and 15 comments, 5 per post.</p>
+      <pre><code>{
+    "startUrls": [{ "url": "https://www.reddit.com/r/Cooking/" }],
+    "sort": "hot",
+    "searchPosts": true,
+    "skipComments": false,
+    "maxPostCount": 4,
+    "maxComments": 5,
+    "maxItems": 30
+}</code></pre>
+
+      <h2>Input fields that carry over</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Your field</th><th>What happens</th></tr></thead>
+          <tbody>
+            <tr><td><code>startUrls</code></td><td>Read as Reddit links: subreddits, posts, comments, profiles and search pages.</td></tr>
+            <tr><td><code>searches</code></td><td>Each entry runs as a keyword search.</td></tr>
+            <tr><td><code>searchCommunityName</code></td><td>Limits the search to that subreddit.</td></tr>
+            <tr><td><code>sort</code>, <code>time</code></td><td>Sort order and time range.</td></tr>
+            <tr><td><code>searchComments</code>, <code>searchCommunities</code>, <code>searchUsers</code></td><td>Same names, same meaning.</td></tr>
+            <tr><td><code>maxPostCount</code></td><td>Posts per link or keyword.</td></tr>
+            <tr><td><code>skipComments</code></td><td><code>false</code> collects comments, <code>true</code> leaves them out.</td></tr>
+            <tr><td><code>maxComments</code></td><td>Comments per post, when <code>skipComments</code> is in the input.</td></tr>
+            <tr><td><code>maxCommunitiesCount</code>, <code>maxUserCount</code></td><td>Caps for community and user search.</td></tr>
+            <tr><td><code>includeNSFW</code></td><td>Includes NSFW posts.</td></tr>
+            <tr><td><code>postDateLimit</code>, <code>commentDateLimit</code></td><td>Only posts or comments newer than that date.</td></tr>
+            <tr><td><code>ignoreStartUrls</code></td><td><code>true</code> skips the links and runs only the searches.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Fields that are ignored</h2>
+      <p><code>proxy</code>, <code>scrollTimeout</code>, <code>navigationTimeout</code>, <code>debugMode</code>, <code>sessionToken</code>, <code>includeMediaLinks</code>, <code>skipUserPosts</code> and <code>skipCommunity</code> are accepted and have no effect. You do not need a proxy setting or a session token; leave them in or take them out.</p>
+
+      <h2>What differs</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Where</th><th>Reddit Scraper Lite</th><th>memo23/reddit-scraper</th></tr></thead>
+          <tbody>
+            <tr><td><code>maxItems</code></td><td>Counts every row</td><td>Counts posts. Comments are capped per post by <code>maxComments</code>.</td></tr>
+            <tr><td>Post <code>id</code></td><td><code>t3_abc123</code></td><td><code>abc123</code>. The prefixed form is in <code>reddit_fullname</code>; <code>parsedId</code> is the same on both.</td></tr>
+            <tr><td>Comment <code>id</code>, <code>postId</code>, <code>parentId</code></td><td>Prefixed</td><td>Prefixed, the same.</td></tr>
+            <tr><td>Reply count on a comment</td><td><code>numberOfReplies</code></td><td><code>numberOfreplies</code> and <code>replies</code></td></tr>
+            <tr><td><code>category</code> on a post</td><td>Present</td><td>Not set on posts; use <code>parsedCommunityName</code>. Comments have it.</td></tr>
+            <tr><td><code>videoUrls</code></td><td>Present</td><td>Not present. <code>isVideo</code>, <code>media</code> and <code>imageUrls</code> are.</td></tr>
+            <tr><td><code>html</code> on a comment</td><td>Present</td><td>Empty. The text is in <code>body</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The other fields a workflow usually reads are there under the names you already use: <code>dataType</code>, <code>url</code>, <code>username</code>, <code>userId</code>, <code>title</code>, <code>body</code>, <code>communityName</code>, <code>parsedCommunityName</code>, <code>numberOfComments</code>, <code>upVotes</code>, <code>upVoteRatio</code>, <code>flair</code>, <code>over18</code>, <code>isAd</code>, <code>thumbnailUrl</code>, <code>imageUrls</code>, <code>createdAt</code> and <code>scrapedAt</code>.</p>
+      <div class="note">If your workflow reads the post <code>id</code> with the <code>t3_</code> prefix, switch that step to <code>reddit_fullname</code>. That is the one change most setups need.</div>
+
+      <h2>What you get that you did not have</h2>
+      <ul>
+        <li><strong>Comment trees you can rebuild.</strong> Every comment carries <code>depth</code> and <code>commentPath</code> next to <code>parentId</code>.</li>
+        <li><strong>Post filters before billing.</strong> Score, comment count, post type, keywords, flair, author and domain filters run before a row is written, so filtered posts are not charged.</li>
+        <li><strong>Only new posts on a schedule.</strong> <code>onlyNewPosts</code> skips everything earlier runs returned.</li>
+        <li><strong>Runs that stop cleanly.</strong> At the run timeout or your spending limit, the run keeps what it collected and ends as succeeded, with the reason in the status message.</li>
+        <li><strong>Table views.</strong> The Output tab shows posts, comment threads and AI analysis as separate tables.</li>
+      </ul>
+
+      <h2>In n8n, Make or a script</h2>
+      <ul>
+        <li><strong>n8n and Make:</strong> open the Apify step, change the Actor to <code>memo23/reddit-scraper</code>, keep the input JSON. Dataset steps after it stay as they are.</li>
+        <li><strong>API:</strong> replace the Actor ID in the run URL: <code>https://api.apify.com/v2/acts/memo23~reddit-scraper/runs</code>. The request body is your existing input.</li>
+        <li><strong>Saved tasks:</strong> create a task on the new Actor and paste the input in JSON mode.</li>
+      </ul>
+
+      <h2>Price</h2>
+      <p>$0.50 per 1,000 rows plus a small start fee per run. The current rates are on the <a href="https://apify.com/memo23/reddit-scraper">Pricing tab</a>.</p>
+
+      <h2>If something does not match</h2>
+      <p>Open an issue on the Actor's Issues tab with the run link and the field that differs, or write to <a href="mailto:muhamed.didovic@gmail.com">muhamed.didovic@gmail.com</a>. Field-name gaps are usually fixed within a day.</p>
+
+      <footer>
+        This page is by the author of memo23/reddit-scraper. Reddit Scraper Lite is a separate Actor by another developer; the names are used only to describe compatibility. Neither Actor is affiliated with Reddit, Inc.
+        <br /><a href="index.html">Muhamed Didović</a> · <a href="https://apify.com/memo23">All scrapers</a>
+      </footer>
+    </main>
+  </body>
+</html>
