@@ -37,7 +37,7 @@
   <body>
     <main>
       <h1>Switching Reddit scrapers on Apify without rewriting your input</h1>
-      <p class="meta">By Muhamed Didović · tested on 30 November 2026 against build 0.0.92</p>
+      <p class="meta">By Muhamed Didović · tested on 30 November 2026 against build 0.0.94</p>
 
       <p class="lede">If you run <strong>Reddit Scraper Lite</strong> (<code>trudax/reddit-scraper-lite</code>) from a saved task, an n8n or Make workflow, or your own script, you can point the same input at <a href="https://apify.com/memo23/reddit-scraper">memo23/reddit-scraper</a> and it runs. This page lists which fields carry over, which are ignored, and the few places where the output differs, so you can test the switch in five minutes.</p>
 
@@ -95,14 +95,11 @@
             <tr><td><code>maxItems</code></td><td>Counts every row</td><td>Counts posts. Comments are capped per post by <code>maxComments</code>.</td></tr>
             <tr><td>Post <code>id</code></td><td><code>t3_abc123</code></td><td><code>abc123</code>. The prefixed form is in <code>reddit_fullname</code>; <code>parsedId</code> is the same on both.</td></tr>
             <tr><td>Comment <code>id</code>, <code>postId</code>, <code>parentId</code></td><td>Prefixed</td><td>Prefixed, the same.</td></tr>
-            <tr><td>Reply count on a comment</td><td><code>numberOfReplies</code></td><td><code>numberOfreplies</code> and <code>replies</code></td></tr>
-            <tr><td><code>category</code> on a post</td><td>Present</td><td>Not set on posts; use <code>parsedCommunityName</code>. Comments have it.</td></tr>
-            <tr><td><code>videoUrls</code></td><td>Present</td><td>Not present. <code>isVideo</code>, <code>media</code> and <code>imageUrls</code> are.</td></tr>
-            <tr><td><code>html</code> on a comment</td><td>Present</td><td>Empty. The text is in <code>body</code>.</td></tr>
+            <tr><td><code>html</code> on a comment</td><td>Reddit's rendered markup</td><td>The comment text as plain paragraphs. Links and formatting stay as Markdown, the same as in <code>body</code>.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>The other fields a workflow usually reads are there under the names you already use: <code>dataType</code>, <code>url</code>, <code>username</code>, <code>userId</code>, <code>title</code>, <code>body</code>, <code>communityName</code>, <code>parsedCommunityName</code>, <code>numberOfComments</code>, <code>upVotes</code>, <code>upVoteRatio</code>, <code>flair</code>, <code>over18</code>, <code>isAd</code>, <code>thumbnailUrl</code>, <code>imageUrls</code>, <code>createdAt</code> and <code>scrapedAt</code>.</p>
+      <p>The other fields a workflow usually reads are there under the names you already use: <code>dataType</code>, <code>url</code>, <code>username</code>, <code>userId</code>, <code>title</code>, <code>body</code>, <code>communityName</code>, <code>parsedCommunityName</code>, <code>numberOfComments</code>, <code>upVotes</code>, <code>upVoteRatio</code>, <code>category</code>, <code>numberOfReplies</code>, <code>flair</code>, <code>over18</code>, <code>isAd</code>, <code>thumbnailUrl</code>, <code>imageUrls</code>, <code>videoUrls</code>, <code>createdAt</code> and <code>scrapedAt</code>.</p>
       <div class="note">If your workflow reads the post <code>id</code> with the <code>t3_</code> prefix, switch that step to <code>reddit_fullname</code>. That is the one change most setups need.</div>
 
       <h2>What you get that you did not have</h2>
