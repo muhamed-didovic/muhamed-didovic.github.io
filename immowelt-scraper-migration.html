@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Switching Immowelt scrapers on Apify without rewriting your input</title>
+    <meta name="description" content="How to migrate a saved Apify task, n8n/Make workflow, or script from igolaizola/immowelt-scraper or Immobilien Export Pro to memo23/immowelt-scraper. 99.2% success rate, 5.0★ rating, $0.65/1K ($0.80/1K Free), 7x cheaper run starts, URL scraping & monitoring mode." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://muhamed-didovic.github.io/immowelt-scraper-migration.html" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700&display=swap" />
+    <style>
+      :root { --ink: #212529; --muted: #6c757d; --line: #e3e6e8; --soft: #f4f6f6; --link: #1e8e4e; --accent: #f1c40f; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { font-size: 16px; }
+      body { color: var(--ink); font: 1em/1.6 Lato, sans-serif; background: #fff; }
+      main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+      h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 0.75rem; }
+      h2 { font-size: 1.3rem; margin: 2.25rem 0 0.6rem; padding-top: 0.25rem; border-top: 3px solid var(--accent); display: inline-block; }
+      p, ul, ol, table, pre { margin-bottom: 1rem; }
+      ul, ol { padding-left: 1.3rem; }
+      li { margin-bottom: 0.35rem; }
+      a { color: var(--link); }
+      .lede { font-size: 1.1rem; color: #343a40; }
+      .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+      .cta { display: inline-block; background: var(--ink); color: #fff; padding: 0.6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 700; margin: 0.25rem 0.5rem 1rem 0; }
+      .cta.secondary { background: #fff; color: var(--ink); border: 1px solid var(--ink); }
+      .scroll { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { background: var(--soft); }
+      code { background: var(--soft); padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+      pre { background: var(--soft); padding: 0.9rem; border-radius: 4px; overflow-x: auto; font-size: 0.88rem; line-height: 1.45; }
+      pre code { background: none; padding: 0; }
+      .note { background: var(--soft); border-left: 4px solid var(--accent); padding: 0.75rem 0.9rem; margin-bottom: 1rem; }
+      footer { color: var(--muted); font-size: 0.9rem; margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Switching Immowelt scrapers on Apify without rewriting your input</h1>
+      <p class="meta">By Muhamed Didović · tested 1 December 2026 against build 0.0.201</p>
+
+      <p class="lede">If you run <code>igolaizola/immowelt-scraper</code> (95.9% success rate) or <code>clearpath/immobilien-export-pro</code> (59.0% success rate, $15.99–$19.99/1K) from a saved task, an n8n/Make workflow, or an API script, you can drop your input straight into <a href="https://apify.com/memo23/immowelt-scraper">memo23/immowelt-scraper</a> — <strong>99.2% success rate across 8,500+ runs, 5.0★ rating, $0.65/1K ($0.80/1K Free), and 7× cheaper run starts ($0.001 Silver+)</strong>.</p>
+
+      <a class="cta" href="https://apify.com/memo23/immowelt-scraper">Open memo23/immowelt-scraper on Apify</a>
+      <a class="cta secondary" href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe">Also scraping Kleinanzeigen.de?</a>
+
+      <h2>The short version</h2>
+      <ol>
+        <li>Copy the JSON input of your current Immowelt task.</li>
+        <li>Open <a href="https://apify.com/memo23/immowelt-scraper">memo23/immowelt-scraper</a>, switch to JSON mode, paste, and set <code>"maxItems": 5</code> to verify.</li>
+        <li>Your existing <code>location</code>, <code>estateType</code>, <code>operation</code>, price/space/room/year filters, <code>energyScores</code>, and <code>keywords</code> work as drop-in aliases.</li>
+        <li>Change the Actor ID in your workflow or API call to <code>memo23~immowelt-scraper</code> (or <code>vLNGFPuJQkuxtQ4jt</code>).</li>
+      </ol>
+
+      <h2>A drop-in input tested live</h2>
+      <p>This exact JSON ran live on build <code>0.0.201</code> (run <code>3iwu3YOi0gfzHEI4a</code>) and returned 5 Augsburg houses for sale with prices, rooms, living space, and expose URLs:</p>
+      <pre><code>{
+  "location": "Augsburg",
+  "estateType": "House",
+  "operation": "Buy",
+  "maxItems": 5,
+  "proxy": { "useApifyProxy": false }
+}</code></pre>
+      <div class="note">Accounts without Apify Residential proxy access can set <code>"proxy": { "useApifyProxy": false }</code> (as tested above). Paid accounts with Residential proxies can omit <code>proxy</code> and use the default.</div>
+
+      <h2>Drop-in compatibility map</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Your field</th><th>Behavior in <code>memo23/immowelt-scraper</code></th></tr></thead>
+          <tbody>
+            <tr><td><code>location</code>, <code>city</code>, <code>cityName</code></td><td>Maps directly to <code>searchLocation</code> (or <code>agencyCities</code> when <code>instantAgencies: true</code>).</td></tr>
+            <tr><td><code>estateType</code>, <code>propertyType</code></td><td>Maps to <code>searchPropertyType</code> (e.g. <code>House</code>, <code>Apartment</code>, <code>haus</code>, <code>wohnung</code>).</td></tr>
+            <tr><td><code>operation</code>, <code>distributionType</code></td><td><code>Buy</code> / <code>Rent</code> / <code>buy</code> / <code>rent</code> / <code>kaufen</code> / <code>mieten</code>.</td></tr>
+            <tr><td><code>properties</code>, <code>urls</code></td><td>Accepted as aliases for <code>startUrls</code> (<code>/suche/</code>, <code>/classified-search</code>, <code>/expose/</code>, and <code>/profil/</code>).</td></tr>
+            <tr><td><code>minPrice</code>, <code>maxPrice</code>, <code>minSpace</code>, <code>maxSpace</code></td><td>Applied as <strong>pre-billing filters</strong> before rows are pushed or charged.</td></tr>
+            <tr><td><code>minRooms</code>, <code>maxRooms</code>, <code>minYearOfConstruction</code>, <code>maxYearOfConstruction</code></td><td>Identical pre-billing filter behavior.</td></tr>
+            <tr><td><code>energyScores</code>, <code>keywords</code>, <code>excludeAgencies</code></td><td>Supported directly.</td></tr>
+            <tr><td><code>incrementalMode</code>, <code>monitorMode</code>, <code>monitorStoreName</code></td><td>Mapped to <code>monitoringMode</code> + <code>storeName</code> so scheduled runs return only unseen listings.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What you get that you did not have</h2>
+      <ul>
+        <li><strong>Paste any Immowelt URL (<code>startUrls</code>).</strong> Supports SEO <code>/suche/...</code> URLs, <code>/classified-search?...</code> URLs, single <code>/expose/{uuid}</code> links, <code>/projekte/expose/...</code>, and agency <code>/profil/{id}</code> pages.</li>
+        <li><strong>Instant Makler DB (<code>instantAgencies: true</code>).</strong> Pull pre-indexed German real-estate agencies filtered by city, postcode, mobile number, or email — zero scraping wait.</li>
+        <li><strong>Pre-billing filters + monitoring mode.</strong> Filter out non-matching price, m², rooms, energy classes, or agencies <em>before</em> billing, and track only new arrivals on daily runs.</li>
+        <li><strong>Opt-in email enrichment (<code>enrichEmails</code>).</strong> Discover agency contact emails from their websites (charged only when found; <code>$0</code> on misses).</li>
+      </ul>
+
+      <h2>Price &amp; reliability comparison</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Metric</th><th><code>igolaizola/immowelt-scraper</code></th><th><code>memo23/immowelt-scraper</code></th></tr></thead>
+          <tbody>
+            <tr><td>30d Run Success Rate</td><td>95.9% (66 failed)</td><td><strong>99.2% (only 3 failed across 8,568 runs)</strong></td></tr>
+            <tr><td>Rating</td><td>5.0★ (2)</td><td><strong>5.0★ (4)</strong></td></tr>
+            <tr><td>Price per 1,000 results</td><td>$1.00 Free · $0.90 Bronze · $0.80 Silver · $0.70 Gold+</td><td><strong>$0.80 Free · $0.75 Bronze · $0.70 Silver · $0.65 Gold+</strong></td></tr>
+            <tr><td>Actor start fee</td><td>$0.010 Free · $0.009 Bronze · $0.008 Silver · $0.007 Gold+</td><td><strong>$0.004 Free · $0.002 Bronze · $0.001 Silver+ (7× cheaper)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Ready-made n8n workflow</h2>
+      <ul>
+        <li><strong>Download:</strong> <a href="assets/n8n/immowelt-new-listings-monitor.json" download>immowelt-new-listings-monitor.json</a> runs <code>memo23/immowelt-scraper</code> daily with <code>monitoringMode: true</code>, sends new German property matches to Telegram, and logs all 12+ key columns to Google Sheets. Import in n8n and set <code>APIFY_TOKEN</code>, <code>TELEGRAM_CHAT_ID</code>, and <code>GOOGLE_SHEET_ID</code>.</li>
+        <li><strong>Germany bundle:</strong> pair with <a href="https://apify.com/memo23/immobilienscout24-scraper">memo23/immobilienscout24-scraper</a> and <a href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe">memo23/kleinanzeigen-search-scraper-ppe</a> for complete German property coverage.</li>
+      </ul>
+
+      <footer>
+        This page is by the author of memo23/immowelt-scraper. Competing Actors mentioned are separate products by other developers; neither Actor is affiliated with Immowelt GmbH.
+        <br /><a href="index.html">Muhamed Didović</a> · <a href="https://apify.com/memo23">All scrapers</a>
+      </footer>
+    </main>
+  </body>
+</html>
