@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Switching Idealista scrapers on Apify without rewriting your input</title>
+    <meta name="description" content="How to switch a saved Apify task, an n8n or Make workflow, or an API integration from igolaizola/idealista-scraper to memo23/idealista-scraper. Save up to 50% with full 80+ property details included at 1x price, search/drawn-map URLs, and $0.10/1K daily delta monitoring." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://muhamed-didovic.github.io/idealista-scraper-migration.html" />
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700&display=swap" />
+    <style>
+      :root { --ink: #212529; --muted: #6c757d; --line: #e3e6e8; --soft: #f4f6f6; --link: #1e8e4e; --accent: #f1c40f; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { font-size: 16px; }
+      body { color: var(--ink); font: 1em/1.6 Lato, sans-serif; background: #fff; }
+      main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+      h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: 0.75rem; }
+      h2 { font-size: 1.3rem; margin: 2.25rem 0 0.6rem; padding-top: 0.25rem; border-top: 3px solid var(--accent); display: inline-block; }
+      p, ul, ol, table, pre { margin-bottom: 1rem; }
+      ul, ol { padding-left: 1.3rem; }
+      li { margin-bottom: 0.35rem; }
+      a { color: var(--link); }
+      .lede { font-size: 1.1rem; color: #343a40; }
+      .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+      .cta { display: inline-block; background: var(--ink); color: #fff; padding: 0.6rem 1rem; border-radius: 4px; text-decoration: none; font-weight: 700; margin: 0.25rem 0.5rem 1rem 0; }
+      .cta.secondary { background: #fff; color: var(--ink); border: 1px solid var(--ink); }
+      .scroll { overflow-x: auto; }
+      table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+      th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+      th { background: var(--soft); }
+      code { background: var(--soft); padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+      pre { background: var(--soft); padding: 0.9rem; border-radius: 4px; overflow-x: auto; font-size: 0.88rem; line-height: 1.45; }
+      pre code { background: none; padding: 0; }
+      .note { background: var(--soft); border-left: 4px solid var(--accent); padding: 0.75rem 0.9rem; margin-bottom: 1rem; }
+      footer { color: var(--muted); font-size: 0.9rem; margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Switching Idealista scrapers on Apify without rewriting your input</h1>
+      <p class="meta">By Muhamed Didović · updated 1 December 2026 against build 0.0.277</p>
+
+      <p class="lede">If you run <code>igolaizola/idealista-scraper</code> from a saved Apify task, an n8n or Make workflow, or your own API integration, you can switch to <a href="https://apify.com/memo23/idealista-scraper">memo23/idealista-scraper</a> with almost zero changes — and pay <strong>from $0.48/1K ($0.80/1K Free) with full 80+ property details included at 1× price</strong> instead of paying 2× when <code>fetchDetails</code> is on.</p>
+
+      <a class="cta" href="https://apify.com/memo23/idealista-scraper">Open memo23/idealista-scraper on Apify</a>
+      <a class="cta secondary" href="https://apify.com/memo23/idealista-agency-scraper">Need Agencies &amp; Emails? Open Idealista Agency Scraper</a>
+
+      <h2>The short version</h2>
+      <ol>
+        <li>Copy your existing input JSON (<code>country</code>, <code>operation</code>, <code>propertyType</code>, <code>location</code>, price/size/bedroom filters).</li>
+        <li>Open <a href="https://apify.com/memo23/idealista-scraper">memo23/idealista-scraper</a>, switch to JSON input, paste, and set <code>"maxItems": 25</code> for a quick check.</li>
+        <li>Compare the output: <code>memo23/idealista-scraper</code> includes full <code>moreCharacteristics</code>, <code>contactInfo</code>, <code>ubication</code>, <code>multimedia</code>, and multilingual <code>comments</code> at 1× price.</li>
+        <li>Swap the Actor ID in your workflow or API call to <code>memo23~idealista-scraper</code> (or <code>OTe82JNUGa93aVcRc</code>).</li>
+      </ol>
+
+      <h2>An input that runs on both</h2>
+      <p>This form-search JSON works on both Actors as-is:</p>
+      <pre><code>{
+  "country": "es",
+  "operation": "sale",
+  "propertyType": "homes",
+  "location": "Madrid",
+  "minPrice": 200000,
+  "maxPrice": 500000,
+  "bedrooms": "2,3",
+  "fetchDetails": true,
+  "maxItems": 50
+}</code></pre>
+
+      <h2>Field-by-field input map</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Field</th><th>Behavior in <code>memo23/idealista-scraper</code></th></tr></thead>
+          <tbody>
+            <tr><td><code>country</code>, <code>operation</code>, <code>propertyType</code></td><td>Same values: <code>es</code> / <code>it</code> / <code>pt</code> / <code>fr</code>, <code>sale</code> / <code>rent</code>, <code>homes</code> / <code>offices</code> / <code>premises</code> / <code>garages</code> / <code>lands</code> / <code>buildings</code> / etc.</td></tr>
+            <tr><td><code>location</code>, <code>locations</code>, <code>postalCodes</code></td><td>Same city/area/district names and postal-code lists, resolved directly against Idealista's location index.</td></tr>
+            <tr><td><code>minPrice</code>, <code>maxPrice</code>, <code>minSize</code>, <code>maxSize</code></td><td>Identical numeric filters.</td></tr>
+            <tr><td><code>bedrooms</code>, <code>bathrooms</code>, <code>homeType</code>, <code>condition</code></td><td>Identical filter names and values.</td></tr>
+            <tr><td><code>publicationDate</code>, <code>sortBy</code></td><td>Same windows (<code>T</code>, <code>Y</code>, <code>W</code>, <code>M</code>) and sort options (plus <code>sortDirection</code>).</td></tr>
+            <tr><td><code>fetchDetails</code></td><td>Default <code>true</code> — and <strong>included in the single result price</strong> (no 2× <code>fetch-detail</code> event!). Set <code>false</code> for fast summary-only rows.</td></tr>
+            <tr><td><code>maxItems</code>, <code>agency</code></td><td>Identical. Also supports <code>agencies</code> (list) and <code>scrapeAgencies: true</code>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What you get that you did not have</h2>
+      <ul>
+        <li><strong>Paste any Idealista search or drawn-map URL (<code>startUrls</code>).</strong> Drop any filtered search URL or custom polygon <code>?shape=</code> URL directly into <code>startUrls</code> — no rebuilding filters manually.</li>
+        <li><strong>Complete result sets past the 1,500-row cap.</strong> <code>splitByPrice</code> (on by default) splits large queries server-side and deduplicates by property ID, returning +31% more rows on large Madrid/Barcelona/Milan searches.</li>
+        <li><strong>Whole-country sweep in one run.</strong> Set <code>scrapeWholeCountry: true</code> for all 52 ES provinces, 107 IT provinces, 28 PT districts, or 100 FR departments.</li>
+        <li><strong>Incremental monitoring &amp; <code>$0.10/1K</code> delta mode.</strong> <code>monitoringMode: true</code> skips previously seen listings; <code>indexMode: true</code> tracks <code>new</code>, <code>price_changed</code>, and <code>removed</code> events without re-fetching unchanged listings.</li>
+        <li><strong>Direct Telegram, Slack, Discord &amp; Webhook alerts.</strong> Push new listings and price cuts straight to your channels on a schedule.</li>
+      </ul>
+
+      <h2>Price comparison</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Workload</th><th><code>igolaizola/idealista-scraper</code></th><th><code>memo23/idealista-scraper</code></th></tr></thead>
+          <tbody>
+            <tr><td>1,000 listings (with full details)</td><td>$1.80 Free · $1.10 Bronze · $1.00 Silver+</td><td><strong>$0.80 Free · $0.55 Bronze · $0.50 Silver · $0.48 Gold+</strong></td></tr>
+            <tr><td>Actor start fee</td><td>$0.005 Free · $0.002 Bronze · $0.001 Silver+</td><td><strong>$0.004 Free · $0.002 Bronze · $0.001 Silver+</strong></td></tr>
+            <tr><td>Daily monitoring of 10,000 listings</td><td>$150–$270/mo (full daily re-scrape)</td><td><strong>~$30/mo via <code>indexMode</code> ($0.10/1K scanned)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">Only looking for real-estate <strong>agencies, phones, and contact emails</strong>? Use the dedicated <a href="https://apify.com/memo23/idealista-agency-scraper">memo23/idealista-agency-scraper</a> at <strong>$2–$4 per 1,000 agencies</strong> (up to 60% cheaper).</div>
+
+      <h2>In n8n, Make or a script</h2>
+      <ul>
+        <li><strong>Ready-made n8n workflow:</strong> <a href="assets/n8n/idealista-price-drop-alerts.json" download>idealista-price-drop-alerts.json</a> runs <code>memo23/idealista-scraper</code> daily in <code>indexMode</code> ($0.10/1K scanned), filters <code>price_changed</code> and <code>new</code> listings, sends a formatted Telegram alert, and appends rows to Google Sheets. In n8n, choose <em>Import from File</em> and set <code>APIFY_TOKEN</code>, <code>TELEGRAM_CHAT_ID</code>, and <code>GOOGLE_SHEET_ID</code>.</li>
+        <li><strong>API:</strong> replace the Actor slug in your run URL with <code>https://api.apify.com/v2/acts/memo23~idealista-scraper/runs</code>.</li>
+      </ul>
+
+      <footer>
+        This page is by the author of memo23/idealista-scraper. Competing Actors mentioned are separate products by other developers; neither Actor is affiliated with Idealista S.A.
+        <br /><a href="index.html">Muhamed Didović</a> · <a href="https://apify.com/memo23">All scrapers</a>
+      </footer>
+    </main>
+  </body>
+</html>
