@@ -21467,7 +21467,7 @@
     "tech": [
       "Apify"
     ],
-    "summary": "US people by name, address, phone or email from three sources in one run, with carrier and line type.",
+    "summary": "US people by name, address, phone or email, with data from three people-search sites plus carrier and line type.",
     "outputs": [
       "name",
       "phones",
