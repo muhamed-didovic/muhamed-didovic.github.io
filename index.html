@@ -54,7 +54,7 @@
   <nav class="primary" aria-label="Primary">
     <a href="projects.html">Resume</a>
     <a href="https://github.com/muhamed-didovic" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://apify.com/memo23" target="_blank" rel="noopener">Apify</a>
+    <a href="https://apify.com/memo23?fpr=cr1sc0" target="_blank" rel="noopener">Apify</a>
     <a href="mailto:muhamed.didovic@gmail.com">Email</a>
   </nav>
 </header>
@@ -66,7 +66,7 @@
     <h1>Scrapers I've built</h1>
     <p class="lede">
       A growing catalog of production-grade web scrapers — most are public on
-      <a href="https://apify.com/memo23" target="_blank" rel="noopener">Apify</a>
+      <a href="https://apify.com/memo23?fpr=cr1sc0" target="_blank" rel="noopener">Apify</a>
       and rentable today. Need something custom?
       <a href="mailto:muhamed.didovic@gmail.com">Email me</a> and I'll build it.
     </p>
@@ -87,7 +87,7 @@
     </div>
 
     <div class="ctas">
-      <a class="btn btn--primary" href="https://apify.com/memo23" target="_blank" rel="noopener">
+      <a class="btn btn--primary" href="https://apify.com/memo23?fpr=cr1sc0" target="_blank" rel="noopener">
         <svg><use href="#i-link"/></svg> Browse on Apify
       </a>
       <a class="btn" href="mailto:muhamed.didovic@gmail.com">
@@ -138,7 +138,7 @@
   <p>Most of my work is private. Tell me what data you need and I'll quote a custom build.<br/>
      <a href="mailto:muhamed.didovic@gmail.com">muhamed.didovic@gmail.com</a></p>
   <div class="links">
-    <a href="https://apify.com/memo23" target="_blank" rel="noopener">Apify</a>
+    <a href="https://apify.com/memo23?fpr=cr1sc0" target="_blank" rel="noopener">Apify</a>
     <a href="https://github.com/muhamed-didovic" target="_blank" rel="noopener">GitHub</a>
     <a href="https://linkedin.com/in/muhamed-didovic-24935434" target="_blank" rel="noopener">LinkedIn</a>
     <a href="projects.html">Resume</a>
@@ -182,6 +182,16 @@
     '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
   }[m]));
 
+  // Apify referral code. Added here, not in scrapers.json, so the data keeps plain Actor URLs.
+  const APIFY_REF = 'cr1sc0';
+  const withRef = (link) => {
+    try {
+      const u = new URL(link);
+      if (/(^|\.)apify\.com$/.test(u.hostname)) u.searchParams.set('fpr', APIFY_REF);
+      return u.toString();
+    } catch { return link; }
+  };
+
   const cardHTML = (s) => {
     const techHTML = s.tech.map(t =>
       `<li class="${pillClass(t)}">${escape(t)}</li>`
@@ -199,7 +209,7 @@
       : `<span class="badge badge--private"><span class="dot"></span>Private</span>`;
 
     const cta = s.status === 'public' && s.link
-      ? `<a class="cta" href="${escape(s.link)}" target="_blank" rel="noopener">
+      ? `<a class="cta" href="${escape(withRef(s.link))}" target="_blank" rel="noopener">
            <svg><use href="#i-link"/></svg> View on Apify
          </a>`
       : `<span class="cta cta--disabled">

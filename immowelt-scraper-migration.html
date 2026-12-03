@@ -40,15 +40,15 @@
       <h1>Switching Immowelt scrapers on Apify without rewriting your input</h1>
       <p class="meta">By Muhamed Didović · tested 1 December 2026 against build 0.0.201</p>
 
-      <p class="lede">If you run <code>igolaizola/immowelt-scraper</code> (95.9% success rate) or <code>clearpath/immobilien-export-pro</code> (59.0% success rate, $15.99–$19.99/1K) from a saved task, an n8n/Make workflow, or an API script, you can drop your input straight into <a href="https://apify.com/memo23/immowelt-scraper">memo23/immowelt-scraper</a> — <strong>99.2% success rate across 8,500+ runs, 5.0★ rating, $0.65/1K ($0.80/1K Free), and 7× cheaper run starts ($0.001 Silver+)</strong>.</p>
+      <p class="lede">If you run <code>igolaizola/immowelt-scraper</code> (95.9% success rate) or <code>clearpath/immobilien-export-pro</code> (59.0% success rate, $15.99–$19.99/1K) from a saved task, an n8n/Make workflow, or an API script, you can drop your input straight into <a href="https://apify.com/memo23/immowelt-scraper?fpr=cr1sc0">memo23/immowelt-scraper</a> — <strong>99.2% success rate across 8,500+ runs, 5.0★ rating, $0.65/1K ($0.80/1K Free), and 7× cheaper run starts ($0.001 Silver+)</strong>.</p>
 
-      <a class="cta" href="https://apify.com/memo23/immowelt-scraper">Open memo23/immowelt-scraper on Apify</a>
-      <a class="cta secondary" href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe">Also scraping Kleinanzeigen.de?</a>
+      <a class="cta" href="https://apify.com/memo23/immowelt-scraper?fpr=cr1sc0">Open memo23/immowelt-scraper on Apify</a>
+      <a class="cta secondary" href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe?fpr=cr1sc0">Also scraping Kleinanzeigen.de?</a>
 
       <h2>The short version</h2>
       <ol>
         <li>Copy the JSON input of your current Immowelt task.</li>
-        <li>Open <a href="https://apify.com/memo23/immowelt-scraper">memo23/immowelt-scraper</a>, switch to JSON mode, paste, and set <code>"maxItems": 5</code> to verify.</li>
+        <li>Open <a href="https://apify.com/memo23/immowelt-scraper?fpr=cr1sc0">memo23/immowelt-scraper</a>, switch to JSON mode, paste, and set <code>"maxItems": 5</code> to verify.</li>
         <li>Your existing <code>location</code>, <code>estateType</code>, <code>operation</code>, price/space/room/year filters, <code>energyScores</code>, and <code>keywords</code> work as drop-in aliases.</li>
         <li>Change the Actor ID in your workflow or API call to <code>memo23~immowelt-scraper</code> (or <code>vLNGFPuJQkuxtQ4jt</code>).</li>
       </ol>
@@ -105,12 +105,12 @@
       <h2>Ready-made n8n workflow</h2>
       <ul>
         <li><strong>Download:</strong> <a href="assets/n8n/immowelt-new-listings-monitor.json" download>immowelt-new-listings-monitor.json</a> runs <code>memo23/immowelt-scraper</code> daily with <code>monitoringMode: true</code>, sends new German property matches to Telegram, and logs all 12+ key columns to Google Sheets. Import in n8n and set <code>APIFY_TOKEN</code>, <code>TELEGRAM_CHAT_ID</code>, and <code>GOOGLE_SHEET_ID</code>.</li>
-        <li><strong>Germany bundle:</strong> pair with <a href="https://apify.com/memo23/immobilienscout24-scraper">memo23/immobilienscout24-scraper</a> and <a href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe">memo23/kleinanzeigen-search-scraper-ppe</a> for complete German property coverage.</li>
+        <li><strong>Germany bundle:</strong> pair with <a href="https://apify.com/memo23/immobilienscout24-scraper?fpr=cr1sc0">memo23/immobilienscout24-scraper</a> and <a href="https://apify.com/memo23/kleinanzeigen-search-scraper-ppe?fpr=cr1sc0">memo23/kleinanzeigen-search-scraper-ppe</a> for complete German property coverage.</li>
       </ul>
 
       <footer>
         This page is by the author of memo23/immowelt-scraper. Competing Actors mentioned are separate products by other developers; neither Actor is affiliated with Immowelt GmbH.
-        <br /><a href="index.html">Muhamed Didović</a> · <a href="https://apify.com/memo23">All scrapers</a>
+        <br /><a href="index.html">Muhamed Didović</a> · <a href="https://apify.com/memo23?fpr=cr1sc0">All scrapers</a>
       </footer>
     </main>
   </body>
