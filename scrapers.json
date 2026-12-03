@@ -4425,30 +4425,6 @@
     "modifiedAt": "2026-05-08T17:00:45.194Z"
   },
   {
-    "id": "greenhouse-jobs-scraper",
-    "title": "Greenhouse Jobs (any board)",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Every job from any Greenhouse board — paste a boards.greenhouse.io URL or company token. Gets title, requisition ID, and full HTML description.",
-    "outputs": [
-      "title",
-      "requisition id",
-      "description",
-      "location",
-      "department",
-      "apply link"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-WcvnoodOT18aBz6Yp-sK62sybYbQ-greenhouse.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/greenhouse-jobs-scraper",
-    "status": "public",
-    "createdAt": "2026-06-02T03:33:22.443Z",
-    "modifiedAt": "2026-06-02T12:43:04.865Z"
-  },
-  {
     "id": "gulftalent-scraper",
     "title": "GulfTalent Middle East Jobs",
     "category": "jobs",
@@ -6019,30 +5995,6 @@
     "status": "public",
     "createdAt": "2025-11-30T11:42:51.702Z",
     "modifiedAt": "2026-05-08T16:42:49.985Z"
-  },
-  {
-    "id": "subito-jobs-scraper",
-    "title": "Subito.it Italy Jobs",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Subito.it job listings (lavoro) across every Italian region — one clean row per posting with title, company, location.",
-    "outputs": [
-      "title",
-      "company",
-      "location",
-      "type",
-      "region",
-      "posted"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-cBCyuL4IUZp8mZTZT-pagL1Y7jwo-subito.jpeg",
-    "thumb": null,
-    "link": "https://apify.com/memo23/subito-jobs-scraper",
-    "status": "public",
-    "createdAt": "2026-07-24T08:36:08.324Z",
-    "modifiedAt": "2026-07-24T08:38:20.668Z"
   },
   {
     "id": "tecnoempleo-scraper",
@@ -9238,30 +9190,6 @@
     "modifiedAt": "2026-07-27T21:20:55.501Z"
   },
   {
-    "id": "rednote-comments-scraper",
-    "title": "RedNote Comments",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Every comment on a RedNote / Xiaohongshu note — text, author, likes, IP location and timestamp.",
-    "outputs": [
-      "comment",
-      "author",
-      "likes",
-      "IP location",
-      "timestamp",
-      "note"
-    ],
-    "icon": null,
-    "thumb": null,
-    "link": "https://apify.com/memo23/rednote-comments-scraper",
-    "status": "public",
-    "createdAt": "2026-08-23T11:56:53.416Z",
-    "modifiedAt": "2026-08-24T07:42:42.756Z"
-  },
-  {
     "id": "rednote-note-detail-scraper",
     "title": "RedNote Note Detail (no login)",
     "category": "social",
@@ -9286,30 +9214,6 @@
     "modifiedAt": "2026-08-24T16:28:55.517Z"
   },
   {
-    "id": "rednote-search-scraper",
-    "title": "RedNote Search",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Search RedNote / Xiaohongshu notes by keyword — relevance, hottest or newest. Note, author, engagement per row.",
-    "outputs": [
-      "note",
-      "author",
-      "likes",
-      "keyword",
-      "sort",
-      "URL"
-    ],
-    "icon": null,
-    "thumb": null,
-    "link": "https://apify.com/memo23/rednote-search-scraper",
-    "status": "public",
-    "createdAt": "2026-08-23T11:54:54.752Z",
-    "modifiedAt": "2026-08-24T07:42:53.975Z"
-  },
-  {
     "id": "rednote-trending-scraper",
     "title": "RedNote Trending Feed",
     "category": "social",
@@ -9332,54 +9236,6 @@
     "status": "public",
     "createdAt": "2026-08-27T19:58:05.230Z",
     "modifiedAt": "2026-08-27T19:59:57.102Z"
-  },
-  {
-    "id": "rednote-user-posts-scraper",
-    "title": "RedNote User Posts",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "A RedNote / Xiaohongshu creator's note catalog — every post with title, like counts and media.",
-    "outputs": [
-      "post",
-      "title",
-      "likes",
-      "collects",
-      "media",
-      "date"
-    ],
-    "icon": null,
-    "thumb": null,
-    "link": "https://apify.com/memo23/rednote-user-posts-scraper",
-    "status": "public",
-    "createdAt": "2026-08-27T19:54:23.149Z",
-    "modifiedAt": "2026-08-27T20:04:59.772Z"
-  },
-  {
-    "id": "rednote-user-profile-scraper",
-    "title": "RedNote User Profile",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "A RedNote / Xiaohongshu user's profile with no login — nickname, red ID, bio, gender, IP location and stats.",
-    "outputs": [
-      "nickname",
-      "red ID",
-      "bio",
-      "followers",
-      "IP location",
-      "stats"
-    ],
-    "icon": null,
-    "thumb": null,
-    "link": "https://apify.com/memo23/rednote-user-profile-scraper",
-    "status": "public",
-    "createdAt": "2026-08-27T19:52:39.336Z",
-    "modifiedAt": "2026-08-27T19:57:08.505Z"
   },
   {
     "id": "rumble-scraper",
@@ -11057,30 +10913,6 @@
     "status": "public",
     "createdAt": "2026-11-12T22:50:50.669Z",
     "modifiedAt": "2026-11-28T14:35:45.256Z"
-  },
-  {
-    "id": "xiaohongshu-rednote-scraper",
-    "title": "Xiaohongshu / RedNote (小红书)",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Xiaohongshu / RedNote (XHS, Little Red Book) — note details, user profiles, category discovery and search.",
-    "outputs": [
-      "note",
-      "author",
-      "likes",
-      "collects",
-      "comments",
-      "images"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-kUYVfH9R5FwzQuCqz-EagMr0gIGw-rednote.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/xiaohongshu-rednote-scraper",
-    "status": "public",
-    "createdAt": "2026-07-18T23:41:29.430Z",
-    "modifiedAt": "2026-07-21T05:17:06.421Z"
   },
   {
     "id": "xiaohongshu-all-in-one-scraper",
@@ -14706,30 +14538,6 @@
     "status": "public",
     "createdAt": "2026-11-23T12:52:13.456Z",
     "modifiedAt": "2026-11-28T14:34:01.290Z"
-  },
-  {
-    "id": "rednote-product-scraper",
-    "title": "RedNote Mall Products",
-    "category": "ecommerce",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "RedNote / Xiaohongshu mall products with no login — a seed product's shop plus related items, prices and sellers.",
-    "outputs": [
-      "product",
-      "price",
-      "shop",
-      "seller",
-      "related",
-      "stock"
-    ],
-    "icon": null,
-    "thumb": null,
-    "link": "https://apify.com/memo23/rednote-product-scraper",
-    "status": "public",
-    "createdAt": "2026-08-27T19:52:43.140Z",
-    "modifiedAt": "2026-08-27T19:57:33.005Z"
   },
   {
     "id": "apify-ricardo-ch-scraper",
@@ -21183,28 +20991,6 @@
     "modifiedAt": "2026-10-07T18:11:37.880Z"
   },
   {
-    "id": "tech-stack-lookup",
-    "title": "Tech Stack Lookup",
-    "category": "business",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Wappalyzer-style live tech lookup for any URL: CMS, framework, analytics, CDN and hosting.",
-    "outputs": [
-      "technology",
-      "category",
-      "version",
-      "confidence"
-    ],
-    "icon": "https://images.apifyusercontent.com/X_hg1Km30QisnfrCkgrBw8LB0ILVoOoWgfRvhR4_-RU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItQXJBY1BFR3o4MmlFc0JXdm4tM0U3YmxoUmdjMi10ZWNoLXN0YWNrLWxvZ28uc3ZnLnBuZw.webp",
-    "thumb": null,
-    "link": "https://apify.com/memo23/tech-stack-lookup",
-    "status": "public",
-    "createdAt": "2026-10-04T05:52:58.676Z",
-    "modifiedAt": "2026-11-30T16:23:17.268Z"
-  },
-  {
     "id": "telecontact-scraper",
     "title": "Telecontact (Morocco)",
     "category": "business",
@@ -24564,30 +24350,6 @@
     "status": "public",
     "createdAt": "2026-08-28T04:02:37.082Z",
     "modifiedAt": "2026-08-28T08:36:35.386Z"
-  },
-  {
-    "id": "uk-property-deals-mcp",
-    "title": "UK Property Deals MCP",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "MCP"
-    ],
-    "summary": "Hosted MCP server for UK property investment deals — query buy-to-let & serviced-accommodation deals for AI agents.",
-    "outputs": [
-      "deal",
-      "BTL",
-      "R2SA",
-      "yield",
-      "price",
-      "MCP"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-VhTjl9e4DtBtfBGdN-pIUnoiIbio-icon.svg.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/uk-property-deals-mcp",
-    "status": "public",
-    "createdAt": "2026-07-13T19:30:34.918Z",
-    "modifiedAt": "2026-07-15T00:18:30.227Z"
   },
   {
     "id": "uk-tenders-scraper",
