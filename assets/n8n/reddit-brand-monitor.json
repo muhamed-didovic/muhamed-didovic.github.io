@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Reddit brand monitor\n\nEvery morning this workflow searches Reddit for your keywords and returns only the posts it has not returned before.\n\n**Set up (2 minutes)**\n1. Get your API token at console.apify.com \u2192 Settings \u2192 API & Integrations.\n2. Open **Run Reddit Scraper** \u2192 Credential \u2192 create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n3. Open **Settings** and put in your own keywords.\n4. Connect **Shape rows** to Slack, Google Sheets, Airtable or email.\n\nActor: apify.com/memo23/reddit-scraper",
+        "content": "## Reddit brand monitor\n\nEvery morning this workflow searches Reddit for your keywords and returns only the posts it has not returned before.\n\n**Set up (2 minutes)**\n1. Get your API token at console.apify.com \u2192 Settings \u2192 API & Integrations.\n2. Open **Run Reddit Scraper** \u2192 Credential \u2192 create a *Header Auth* credential: name `Authorization`, value `Bearer YOUR_TOKEN`.\n3. Open **Settings** and put in your own keywords.\n4. Connect **Shape rows** to Slack, Google Sheets, Airtable or email.\n\nActor: https://apify.com/memo23/reddit-scraper?fpr=cr1sc0",
         "height": 420,
         "width": 420
       },
