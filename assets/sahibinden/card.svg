@@ -41,7 +41,7 @@
       <text x="250" y="25" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFE000" text-anchor="middle">Phone numbers</text>
 
       <rect x="0" y="52" width="180" height="38" rx="19" fill="none" stroke="#FFE000" stroke-width="2"/>
-      <text x="90" y="77" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFE000" text-anchor="middle">Cloudflare bypass</text>
+      <text x="90" y="77" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFE000" text-anchor="middle">No login needed</text>
 
       <rect x="195" y="52" width="160" height="38" rx="19" fill="none" stroke="#FFE000" stroke-width="2"/>
       <text x="275" y="77" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFE000" text-anchor="middle">JSON or CSV</text>

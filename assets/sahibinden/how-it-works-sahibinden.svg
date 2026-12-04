@@ -49,18 +49,18 @@
     <rect x="0" y="0" width="320" height="460" rx="20" fill="#2C2C2C" stroke="#FFE000" stroke-width="2"/>
     <rect x="0" y="0" width="320" height="60" rx="20" fill="#FFE000"/>
     <rect x="0" y="40" width="320" height="20" fill="#FFE000"/>
-    <text x="160" y="40" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle">2. Fetch + Parse</text>
+    <text x="160" y="40" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a1a1a" text-anchor="middle">2. Collect</text>
     <g font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#FFFFFF">
-      <text x="30" y="110">Apify Unblocker</text>
-      <text x="30" y="140" fill="#888" font-size="14">clears Cloudflare</text>
-      <text x="30" y="180">Search page HTML</text>
-      <text x="30" y="210" fill="#888" font-size="14">20 listings per page</text>
-      <text x="30" y="250">cheerio parser</text>
-      <text x="30" y="280" fill="#888" font-size="14">title, price, rooms, area</text>
-      <text x="30" y="320">Detail page fetch</text>
-      <text x="30" y="350" fill="#888" font-size="14">25 attributes + GPS</text>
-      <text x="30" y="390">Phone deobfuscation</text>
-      <text x="30" y="420" fill="#888" font-size="14">CSS-hidden numbers</text>
+      <text x="30" y="110">Search results</text>
+      <text x="30" y="140" fill="#888" font-size="14">every page, 20 listings each</text>
+      <text x="30" y="180">Listing rows</text>
+      <text x="30" y="210" fill="#888" font-size="14">title, price, rooms, area</text>
+      <text x="30" y="250">Full listing details</text>
+      <text x="30" y="280" fill="#888" font-size="14">25 attributes + GPS</text>
+      <text x="30" y="320">Seller phone numbers</text>
+      <text x="30" y="350" fill="#888" font-size="14">opt-in add-on</text>
+      <text x="30" y="390">Automatic retries</text>
+      <text x="30" y="420" fill="#888" font-size="14">a failed page is tried again</text>
     </g>
   </g>
 
@@ -90,5 +90,5 @@
   </g>
 
   <!-- Bottom note -->
-  <text x="600" y="660" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">No login required. Unblocker handles Cloudflare. Cookies optional for authenticated features.</text>
+  <text x="600" y="660" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">No sahibinden login required for search results. Cookies optional for signed-in pages.</text>
 </svg>
