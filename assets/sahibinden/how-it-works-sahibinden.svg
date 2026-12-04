@@ -35,7 +35,7 @@
       <text x="30" y="320">Max results</text>
       <text x="30" y="350" fill="#888" font-size="14">Cap pagination</text>
       <text x="30" y="390">Phone extraction</text>
-      <text x="30" y="420" fill="#888" font-size="14">opt-in add-on</text>
+      <text x="30" y="420" fill="#888" font-size="14">on by default, paid add-on</text>
     </g>
   </g>
 
@@ -58,7 +58,7 @@
       <text x="30" y="250">Full listing details</text>
       <text x="30" y="280" fill="#888" font-size="14">25 attributes + GPS</text>
       <text x="30" y="320">Seller phone numbers</text>
-      <text x="30" y="350" fill="#888" font-size="14">opt-in add-on</text>
+      <text x="30" y="350" fill="#888" font-size="14">from each listing opened</text>
       <text x="30" y="390">Automatic retries</text>
       <text x="30" y="420" fill="#888" font-size="14">a failed page is tried again</text>
     </g>
