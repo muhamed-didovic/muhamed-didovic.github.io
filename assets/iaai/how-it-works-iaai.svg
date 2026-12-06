@@ -10,6 +10,9 @@
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#7E93AC"/>
     </marker>
+    <marker id="arrowL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FB0D0"/>
+    </marker>
   </defs>
 
   <rect width="1200" height="720" fill="#F5F8FB"/>
@@ -25,11 +28,12 @@
   <text x="118" y="168" font-size="23" font-weight="700" fill="#0A2340">Seed</text>
   <g font-size="16" fill="#4A6480">
     <text x="76" y="209">Pick categories + makes,</text>
-    <text x="76" y="234">or paste your own URLs:</text>
+    <text x="76" y="234">or paste listing, search</text>
+    <text x="76" y="259">or lot URLs:</text>
   </g>
   <g font-size="12.5" fill="#12395E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="76" y="266">/Vehiclelisting/Cars/Ford</text>
-    <text x="76" y="292">/VehicleDetail/46314273~US</text>
+    <text x="76" y="286">/Vehiclelisting/Cars/Ford</text>
+    <text x="76" y="306">/VehicleDetail/46314273~US</text>
   </g>
 
   <!-- STEP 2 -->
@@ -38,13 +42,13 @@
   </g>
   <circle cx="386" cy="160" r="19" fill="#12395E"/>
   <text x="386" y="168" text-anchor="middle" font-size="21" font-weight="700" fill="#FFF">2</text>
-  <text x="418" y="168" font-size="23" font-weight="700" fill="#0A2340">Warm up</text>
+  <text x="418" y="168" font-size="23" font-weight="700" fill="#0A2340">Every page</text>
   <g font-size="16" fill="#4A6480">
-    <text x="376" y="209">Load a listing page first so</text>
-    <text x="376" y="233">the edge layer issues its</text>
-    <text x="376" y="257">cookies. Lot pages are only</text>
-    <text x="376" y="281">served to a warmed session,</text>
-    <text x="376" y="305">on a sticky residential IP.</text>
+    <text x="376" y="209">Go through every results</text>
+    <text x="376" y="233">page, 100 lots at a time,</text>
+    <text x="376" y="257">up to maxItems. Filters</text>
+    <text x="376" y="281">narrow it by state, damage,</text>
+    <text x="376" y="305">title, year and Buy Now.</text>
   </g>
 
   <!-- STEP 3 -->
@@ -53,12 +57,12 @@
   </g>
   <circle cx="686" cy="160" r="19" fill="#12395E"/>
   <text x="686" y="168" text-anchor="middle" font-size="21" font-weight="700" fill="#FFF">3</text>
-  <text x="718" y="168" font-size="23" font-weight="700" fill="#0A2340">Collect lots</text>
+  <text x="718" y="168" font-size="23" font-weight="700" fill="#0A2340">Queue once</text>
   <g font-size="16" fill="#4A6480">
-    <text x="676" y="209">Each listing page yields up</text>
-    <text x="676" y="233">to 100 lot links, queued as</text>
-    <text x="676" y="257">individual requests carrying</text>
-    <text x="676" y="281">the listing page as referer.</text>
+    <text x="676" y="209">Each lot is queued once,</text>
+    <text x="676" y="233">even when two listings</text>
+    <text x="676" y="257">show it, and paging stops</text>
+    <text x="676" y="281">once maxItems is reached.</text>
   </g>
 
   <!-- STEP 4 -->
@@ -69,26 +73,49 @@
   <text x="986" y="168" text-anchor="middle" font-size="21" font-weight="700" fill="#FFF">4</text>
   <text x="1018" y="168" font-size="23" font-weight="700" fill="#0A2340">Parse</text>
   <g font-size="16" fill="#4A6480">
-    <text x="976" y="209">Read the lot's own</text>
-    <text x="976" y="233">structured record,</text>
-    <text x="976" y="257">not the rendered</text>
-    <text x="976" y="281">HTML.</text>
+    <text x="976" y="209">Turn each lot into</text>
+    <text x="976" y="233">one flat row, with</text>
+    <text x="976" y="257">damage, keys and</text>
+    <text x="976" y="281">engine filled in.</text>
   </g>
 
   <line x1="312" y1="224" x2="344" y2="224" stroke="#7E93AC" stroke-width="2.5" marker-end="url(#arrow)"/>
   <line x1="612" y1="224" x2="644" y2="224" stroke="#7E93AC" stroke-width="2.5" marker-end="url(#arrow)"/>
   <line x1="912" y1="224" x2="944" y2="224" stroke="#7E93AC" stroke-width="2.5" marker-end="url(#arrow)"/>
 
-  <!-- WHY IT MATTERS -->
+  <!-- TWO WAYS THROUGH A BIG LISTING -->
   <g filter="url(#sh)">
     <rect x="52" y="360" width="536" height="152" rx="16" fill="#0A2340"/>
   </g>
-  <text x="80" y="400" font-size="20" font-weight="700" fill="#FFC24B">Why read the record, not the page?</text>
-  <g font-size="16" fill="#C7D8E9">
-    <text x="80" y="432">Most values on an IAAI lot page are filled in by the</text>
-    <text x="80" y="456">browser, so they are blank in the HTML source. Selector-</text>
-    <text x="80" y="480">based scrapers return empty damage, keys and engine</text>
-    <text x="80" y="500">columns. Reading the underlying record returns all of them.</text>
+  <text x="80" y="400" font-size="20" font-weight="700" fill="#FFC24B">Two ways through a big listing</text>
+  <g font-size="12.5" fill="#8FB0D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="80" y="442">searchAllPages on</text>
+    <text x="80" y="486">searchAllPages off</text>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="228" y="422" width="66" height="30" rx="8" fill="#12395E"/>
+    <text x="261" y="442" fill="#FFFFFF">Page 1</text>
+    <rect x="324" y="422" width="66" height="30" rx="8" fill="#12395E"/>
+    <text x="357" y="442" fill="#FFFFFF">Page 2</text>
+    <text x="428" y="442" fill="#C7D8E9">&#8230;</text>
+    <rect x="464" y="422" width="82" height="30" rx="8" fill="#12395E"/>
+    <text x="505" y="442" fill="#FFFFFF">Page 216</text>
+
+    <rect x="228" y="466" width="90" height="30" rx="8" fill="#12395E"/>
+    <text x="273" y="486" fill="#FFFFFF">Cars/Ford</text>
+    <rect x="348" y="466" width="64" height="30" rx="8" fill="#12395E"/>
+    <text x="380" y="486" fill="#FFFFFF">F-150</text>
+    <rect x="442" y="466" width="54" height="30" rx="8" fill="url(#amber)"/>
+    <text x="469" y="486" fill="#0A2340">2016</text>
+    <rect x="502" y="466" width="54" height="30" rx="8" fill="url(#amber)"/>
+    <text x="529" y="486" fill="#0A2340">2017</text>
+  </g>
+  <g stroke="#8FB0D0" stroke-width="2" marker-end="url(#arrowL)">
+    <line x1="298" y1="437" x2="318" y2="437"/>
+    <line x1="394" y1="437" x2="412" y2="437"/>
+    <line x1="440" y1="437" x2="458" y2="437"/>
+    <line x1="322" y1="481" x2="342" y2="481"/>
+    <line x1="416" y1="481" x2="436" y2="481"/>
   </g>
 
   <!-- STEP 5 / VIN -->
@@ -99,8 +126,8 @@
   <text x="654" y="402" text-anchor="middle" font-size="21" font-weight="700" fill="#FFF">5</text>
   <text x="686" y="402" font-size="23" font-weight="700" fill="#0A2340">Decode the masked VIN (optional)</text>
   <g transform="translate(700 448)">
-    <rect x="-56" y="-21" width="252" height="42" rx="10" fill="#0A2340"/>
-    <text x="70" y="8" text-anchor="middle" font-size="21" font-weight="700" fill="#FFC24B" letter-spacing="2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1FTFW1EV3AK******</text>
+    <rect x="-66" y="-21" width="272" height="42" rx="10" fill="#0A2340"/>
+    <text x="70" y="8" text-anchor="middle" font-size="21" font-weight="700" fill="#FFC24B" letter-spacing="1.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">1FTFW1EV3AK******</text>
   </g>
   <text x="920" y="443" font-size="15.5" fill="#4A6480">IAAI hides the last six. The</text>
   <text x="920" y="465" font-size="15.5" fill="#4A6480">eleven shown still decode to</text>
