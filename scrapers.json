@@ -287,6 +287,30 @@
     "modifiedAt": "2026-11-03T13:25:33.168Z"
   },
   {
+    "id": "athome-lu-scraper",
+    "title": "atHome.lu (Luxembourg)",
+    "category": "real-estate",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Luxembourg homes for sale and rent from atHome.lu, with energy class, coordinates and agency contacts.",
+    "outputs": [
+      "price",
+      "surface",
+      "bedrooms",
+      "energy class",
+      "coordinates",
+      "agency"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-4BcUCjr3ZBnPzoMxY-WGhcx4xRmW-athome.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/athome-lu-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:47:27.921Z",
+    "modifiedAt": "2026-12-07T12:35:38.741Z"
+  },
+  {
     "id": "au-property-multi-portal-scraper",
     "title": "AU Property — All Major Portals",
     "category": "real-estate",
@@ -1586,6 +1610,30 @@
     "modifiedAt": "2026-09-23T08:32:18.175Z"
   },
   {
+    "id": "krisha-scraper",
+    "title": "Krisha.kz (Kazakhstan)",
+    "category": "real-estate",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Kazakhstan apartments, houses, land and commercial property for sale or rent, with optional full ad details.",
+    "outputs": [
+      "price KZT",
+      "rooms",
+      "area",
+      "floor",
+      "district",
+      "seller type"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-uTuZglHD6e4Rtkmb4-7VPdsrzImN-krisha.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/krisha-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T09:44:50.698Z",
+    "modifiedAt": "2026-12-06T11:50:14.135Z"
+  },
+  {
     "id": "kyero",
     "title": "Kyero Spanish Property",
     "category": "real-estate",
@@ -2146,6 +2194,30 @@
     "status": "public",
     "createdAt": "2025-06-29T03:27:00.939Z",
     "modifiedAt": "2026-05-08T16:14:27.657Z"
+  },
+  {
+    "id": "propertyguru-scraper",
+    "title": "PropertyGuru (Singapore & Malaysia)",
+    "category": "real-estate",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Singapore and Malaysia homes for sale and rent, with optional agent phone, WhatsApp and coordinates.",
+    "outputs": [
+      "price",
+      "PSF",
+      "beds",
+      "size",
+      "tenure",
+      "agent",
+      "agency"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-CYGCBwgc4hAmzQo6h-bDlbdAVI0G-propertyguru.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/propertyguru-scraper",
+    "status": "public",
+    "createdAt": "2026-11-17T07:47:18.243Z",
+    "modifiedAt": "2026-12-07T12:58:52.788Z"
   },
   {
     "id": "propertyware-scraper",
@@ -2971,6 +3043,29 @@
     "status": "public",
     "createdAt": "2026-09-13T12:15:09.606Z",
     "modifiedAt": "2026-11-03T21:13:09.610Z"
+  },
+  {
+    "id": "urbanhome-scraper",
+    "title": "UrbanHome.ch (Switzerland)",
+    "category": "real-estate",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Swiss homes, offices and parking for rent or sale by town, postcode or canton.",
+    "outputs": [
+      "rent CHF",
+      "rooms",
+      "m²",
+      "floor",
+      "availability",
+      "advertiser"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-8YTcBE3i4AjbXZQAx-liuLGoG8W5-urbanhome.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/urbanhome-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T10:05:47.127Z",
+    "modifiedAt": "2026-12-04T02:23:04.539Z"
   },
   {
     "id": "probate-foreclosure-leads-scraper",
@@ -4021,6 +4116,29 @@
     "modifiedAt": "2026-08-12T11:36:15.094Z"
   },
   {
+    "id": "cv-library-jobs-scraper",
+    "title": "CV-Library Jobs (UK)",
+    "category": "jobs",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "UK job listings from CV-Library with salary, coordinates and the full description.",
+    "outputs": [
+      "title",
+      "company",
+      "salary",
+      "location",
+      "employment type",
+      "posted"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-JvPhdFvgq6w79AsmX-pVtSa7fI90-CV-Library_logo.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/cv-library-jobs-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T06:32:51.825Z",
+    "modifiedAt": "2026-12-06T07:05:29.419Z"
+  },
+  {
     "id": "cwjobs-scraper",
     "title": "CWjobs UK Tech Jobs",
     "category": "jobs",
@@ -4257,6 +4375,30 @@
     "status": "public",
     "createdAt": "2026-11-16T16:13:39.115Z",
     "modifiedAt": "2026-11-28T14:33:04.747Z"
+  },
+  {
+    "id": "free-work-jobs-scraper",
+    "title": "Free-Work Jobs (France IT)",
+    "category": "jobs",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "French IT freelance, CDI and CDD jobs with daily rate or salary and remote mode.",
+    "outputs": [
+      "title",
+      "daily rate",
+      "salary",
+      "remote",
+      "city",
+      "posted"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-ytsXhFnOlRhDU4u3c-1fkqGs6iil-freework.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/free-work-jobs-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:54:29.999Z",
+    "modifiedAt": "2026-12-06T10:16:26.430Z"
   },
   {
     "id": "freelancer-com-scraper",
@@ -4615,6 +4757,29 @@
     "status": "public",
     "createdAt": "2026-06-05T10:24:17.149Z",
     "modifiedAt": "2026-06-05T22:14:14.992Z"
+  },
+  {
+    "id": "himalayas-jobs-scraper",
+    "title": "Himalayas Remote Jobs",
+    "category": "jobs",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Remote jobs from Himalayas by keyword or company, filterable by country, seniority and salary.",
+    "outputs": [
+      "title",
+      "company",
+      "salary",
+      "seniority",
+      "countries",
+      "apply link"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-vXZVnzWczSnp7SjRr-AcMhIMNpbm-himalayas.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/himalayas-jobs-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T10:36:46.589Z",
+    "modifiedAt": "2026-12-06T11:04:25.118Z"
   },
   {
     "id": "apify-hiring-cafe-scraper-rental",
@@ -6308,6 +6473,29 @@
     "modifiedAt": "2026-05-25T13:18:35.620Z"
   },
   {
+    "id": "workable-jobs-hiring-scraper",
+    "title": "Workable Jobs + Hiring Signals",
+    "category": "jobs",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Workable job boards plus which applicant system a company uses and how fast it is hiring.",
+    "outputs": [
+      "title",
+      "department",
+      "remote",
+      "salary",
+      "ATS provider",
+      "open roles"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-keuN5GLg3NQqAgcM0-9JbhhPxmab-workable.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/workable-jobs-hiring-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:30:18.779Z",
+    "modifiedAt": "2026-12-06T21:43:26.729Z"
+  },
+  {
     "id": "workday-jobs-api",
     "title": "Workday Jobs (any company)",
     "category": "jobs",
@@ -6450,6 +6638,53 @@
     "status": "public",
     "createdAt": "2026-11-03T21:12:29.212Z",
     "modifiedAt": "2026-12-02T15:11:20.997Z"
+  },
+  {
+    "id": "apple-music-scraper",
+    "title": "Apple Music",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Apple Music songs, albums, artists, playlists and top charts across 150+ countries.",
+    "outputs": [
+      "track",
+      "album",
+      "artist",
+      "ISRC",
+      "UPC",
+      "label",
+      "chart"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-qCfI7tMwaJAjgIzuJ-ubpkpt5Es1-applemusic.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/apple-music-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T22:04:02.243Z",
+    "modifiedAt": "2026-12-07T11:20:08.746Z"
+  },
+  {
+    "id": "bandcamp-scraper",
+    "title": "Bandcamp",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Bandcamp albums, tracks, artists, labels and merch by search or link.",
+    "outputs": [
+      "album",
+      "tracklist",
+      "tags",
+      "price",
+      "formats",
+      "label"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-FhXng0C35aIpJVJNX-UsBW6VkVgq-bancamp.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/bandcamp-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T13:42:42.778Z",
+    "modifiedAt": "2026-12-07T14:24:34.216Z"
   },
   {
     "id": "beatport-scraper",
@@ -7520,6 +7755,29 @@
     "modifiedAt": "2026-12-01T21:56:27.363Z"
   },
   {
+    "id": "hongguo-short-drama-scraper",
+    "title": "Hongguo Short Dramas (红果短剧)",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Hongguo micro-drama catalogs by keyword, series or chart, with heat scores and cast.",
+    "outputs": [
+      "title",
+      "synopsis",
+      "episodes",
+      "heat score",
+      "rating",
+      "cast"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-dz83l9FB6AhWVejMG-7d6BS9qjUR-hongguo.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/hongguo-short-drama-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T22:02:39.682Z",
+    "modifiedAt": "2026-12-07T11:19:24.421Z"
+  },
+  {
     "id": "influencer-scraper",
     "title": "Influencer Finder (IG·TikTok·YouTube)",
     "category": "social",
@@ -7613,6 +7871,29 @@
     "modifiedAt": "2026-09-04T05:51:47.825Z"
   },
   {
+    "id": "instagram-business-discovery",
+    "title": "Instagram Business Discovery",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Finds similar business and creator accounts from seed handles, with optional contact details.",
+    "outputs": [
+      "username",
+      "category",
+      "followers",
+      "website",
+      "email",
+      "phone"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-Rk05R3D2vXroJjVkt-fkK04p82Nb-instagram-logo-colored.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/instagram-business-discovery",
+    "status": "public",
+    "createdAt": "2026-12-06T21:59:44.635Z",
+    "modifiedAt": "2026-12-07T11:18:17.726Z"
+  },
+  {
     "id": "instagram-carousel-analyzer",
     "title": "Instagram Carousel Analyzer",
     "category": "social",
@@ -7633,6 +7914,28 @@
     "status": "public",
     "createdAt": "2026-11-15T11:52:27.411Z",
     "modifiedAt": "2026-11-28T12:42:46.390Z"
+  },
+  {
+    "id": "instagram-comment-likers-scraper",
+    "title": "Instagram Comment Likers",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Accounts that liked specific comments, or comments matching words like \"price\" or \"link\".",
+    "outputs": [
+      "comment",
+      "liker",
+      "username",
+      "bio",
+      "email"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-6PZScibS834OjLfxM-2jbAlu1wzh-instagram.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/instagram-comment-likers-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:33:09.520Z",
+    "modifiedAt": "2026-12-07T11:15:40.217Z"
   },
   {
     "id": "instagram-email-phone-scraper",
@@ -7751,6 +8054,28 @@
     "status": "public",
     "createdAt": "2026-08-28T15:58:53.471Z",
     "modifiedAt": "2026-09-03T15:08:40.444Z"
+  },
+  {
+    "id": "instagram-follower-search",
+    "title": "Instagram Follower Search",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Searches inside a public account's followers or following by keyword, name or handle.",
+    "outputs": [
+      "username",
+      "name",
+      "bio",
+      "email",
+      "match"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-7XVytBhL6lcnvd1GD-MJIy4R5Qqp-instagram.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/instagram-follower-search",
+    "status": "public",
+    "createdAt": "2026-12-06T11:06:31.409Z",
+    "modifiedAt": "2026-12-06T11:52:31.655Z"
   },
   {
     "id": "instagram-follower-tracker",
@@ -8109,6 +8434,28 @@
     "status": "public",
     "createdAt": "2026-07-18T11:47:22.427Z",
     "modifiedAt": "2026-07-27T05:04:11.117Z"
+  },
+  {
+    "id": "instagram-reels-audio-analyzer",
+    "title": "Instagram Reels Audio Analyzer",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Reels audio details: original sound or licensed music, trending status, reuse rights and gifts.",
+    "outputs": [
+      "audio ID",
+      "original vs licensed",
+      "trending",
+      "duration",
+      "gifts enabled"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-EgIwfHkGJciUzwYod-wik0LuOH0h-instagram-logo-colored.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/instagram-reels-audio-analyzer",
+    "status": "public",
+    "createdAt": "2026-12-07T11:43:59.331Z",
+    "modifiedAt": "2026-12-07T20:32:52.470Z"
   },
   {
     "id": "instagram-reel-scraper",
@@ -8836,6 +9183,29 @@
     "modifiedAt": "2026-06-18T12:47:25.537Z"
   },
   {
+    "id": "microsoft-ads-library-scraper",
+    "title": "Microsoft Ads Library",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Bing and Microsoft ads across 30 EU/EEA countries, with impressions and run dates.",
+    "outputs": [
+      "headline",
+      "description",
+      "advertiser",
+      "impressions",
+      "run dates",
+      "format"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-rxZJTba956pNWeKaz-6EcjunaRBP-microsoft-ads1742289497.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/microsoft-ads-library-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T06:39:59.010Z",
+    "modifiedAt": "2026-12-06T10:16:16.135Z"
+  },
+  {
     "id": "multi-platform-ad-spy-unified",
     "title": "Multi-Platform Ad Spy",
     "category": "social",
@@ -8976,6 +9346,28 @@
     "status": "public",
     "createdAt": "2026-11-26T12:46:46.651Z",
     "modifiedAt": "2026-12-02T22:47:10.796Z"
+  },
+  {
+    "id": "pinterest-ads-library-scraper",
+    "title": "Pinterest Ads Library",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Pinterest ads with creatives, landing pages, EU and Brazil reach, run dates and targeting.",
+    "outputs": [
+      "creative",
+      "landing URL",
+      "reach",
+      "run dates",
+      "targeting"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-BtSBCZwd3aBiNHGLf-Ifd8Rlmp6h-pinterest_ads.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/pinterest-ads-library-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:32:27.964Z",
+    "modifiedAt": "2026-12-06T21:41:02.762Z"
   },
   {
     "id": "pinterest",
@@ -9519,6 +9911,28 @@
     "modifiedAt": "2026-11-08T09:42:41.446Z"
   },
   {
+    "id": "stackoverflow-scraper",
+    "title": "Stack Overflow",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Stack Overflow and Stack Exchange questions, top answers, tags and users.",
+    "outputs": [
+      "question",
+      "accepted answer",
+      "score",
+      "tags",
+      "user"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-8d11VxdYg95gAGvVW-yw6DoJyiw2-stackoverflow.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/stackoverflow-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:40:43.088Z",
+    "modifiedAt": "2026-12-07T20:48:33.407Z"
+  },
+  {
     "id": "stocktwits-scraper",
     "title": "Stocktwits",
     "category": "social",
@@ -9636,6 +10050,28 @@
     "status": "public",
     "createdAt": "2026-11-02T07:41:22.478Z",
     "modifiedAt": "2026-11-08T09:40:44.909Z"
+  },
+  {
+    "id": "threads-followers-scraper",
+    "title": "Threads Followers",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Followers and following of any public Threads account, with optional bios and stats.",
+    "outputs": [
+      "handle",
+      "name",
+      "verified",
+      "followers",
+      "bio"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-33uilqjnfzWzQdLEn-MC6Gy1C1Zd-threads.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/threads-followers-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T11:55:05.472Z",
+    "modifiedAt": "2026-12-06T12:06:14.713Z"
   },
   {
     "id": "threads-scraper",
@@ -10230,6 +10666,29 @@
     "modifiedAt": "2026-12-01T23:15:13.123Z"
   },
   {
+    "id": "tiktok-short-drama-scraper",
+    "title": "TikTok Short Dramas",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "TikTok Short Drama and PineDrama series by creator or keyword, with episodes and watch counts.",
+    "outputs": [
+      "series",
+      "synopsis",
+      "episodes",
+      "watch count",
+      "tags",
+      "creator"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-DBI8aT4nq2xGs0dQ3-gr4mB7IPBZ-tiktok.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/tiktok-short-drama-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T06:35:38.747Z",
+    "modifiedAt": "2026-12-04T06:40:00.955Z"
+  },
+  {
     "id": "tiktok-story-viewer",
     "title": "TikTok Stories",
     "category": "social",
@@ -10773,6 +11232,28 @@
     "status": "public",
     "createdAt": "2026-11-13T06:46:39.872Z",
     "modifiedAt": "2026-11-28T14:00:08.201Z"
+  },
+  {
+    "id": "x-lists-communities-scraper",
+    "title": "X / Twitter Lists & Communities",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Posts, members and followers of public X lists and communities.",
+    "outputs": [
+      "post",
+      "member",
+      "metrics",
+      "bio email",
+      "media"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-O9d7a2YNHyH5hK4BQ-sB46ojLaaZ-x-logo-twitter-elon-musk_dezeen_2364_col_0.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/x-lists-communities-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:01:28.405Z",
+    "modifiedAt": "2026-12-06T21:45:54.904Z"
   },
   {
     "id": "x-twitter-profile-scraper",
@@ -11557,6 +12038,28 @@
     "modifiedAt": "2026-07-01T09:09:15.900Z"
   },
   {
+    "id": "alza-scraper",
+    "title": "Alza (CZ, DE, AT, SK, HU, UK)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Alza products with prices, discounts, stock, ratings and full specs.",
+    "outputs": [
+      "price",
+      "discount",
+      "stock",
+      "rating",
+      "specs"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-1ut3pFdY6Tu9e1x1n-WmbHbnF56v-alza.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/alza-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:32:31.157Z",
+    "modifiedAt": "2026-12-06T16:56:09.696Z"
+  },
+  {
     "id": "amazon-autocomplete-scraper",
     "title": "Amazon Autocomplete (+volume)",
     "category": "ecommerce",
@@ -11869,6 +12372,30 @@
     "modifiedAt": "2026-12-01T12:44:08.083Z"
   },
   {
+    "id": "autoboerse-scraper",
+    "title": "autoboerse.de (German Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "German dealer cars with VIN, battery health and certificate, and the dealer's imprint.",
+    "outputs": [
+      "price",
+      "mileage",
+      "VIN",
+      "battery health",
+      "range",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-rZKE7v7gJ92MnABsP-kVJn66yTHg-autoborse.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/autoboerse-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T22:02:54.708Z",
+    "modifiedAt": "2026-12-06T10:46:56.359Z"
+  },
+  {
     "id": "autohero-cars-scraper",
     "title": "Autohero Used Cars (All Europe)",
     "category": "ecommerce",
@@ -11891,6 +12418,30 @@
     "status": "public",
     "createdAt": "2026-05-31T03:42:36.994Z",
     "modifiedAt": "2026-06-01T22:25:17.637Z"
+  },
+  {
+    "id": "autolina-scraper",
+    "title": "Autolina.ch (Swiss Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Swiss car listings with battery capacity, range and state of health, plus the dealer.",
+    "outputs": [
+      "price CHF",
+      "mileage",
+      "battery",
+      "range",
+      "photos",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-ePy8Ey5iGjma5tWMA-k3amsB4e6B-autolina.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/autolina-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T21:49:37.992Z",
+    "modifiedAt": "2026-12-06T10:46:48.952Z"
   },
   {
     "id": "autoscout24-scraper",
@@ -12032,6 +12583,30 @@
     "status": "public",
     "createdAt": "2026-03-09T10:21:55.960Z",
     "modifiedAt": "2026-05-08T15:54:38.911Z"
+  },
+  {
+    "id": "autouncle-scraper",
+    "title": "AutoUncle (14 EU markets)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Used car listings with deal ratings and price versus market across 14 European markets.",
+    "outputs": [
+      "price",
+      "deal rating",
+      "market delta",
+      "mileage",
+      "power",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-KfbuKcfC3tkZHlOsI-spVsIi9ElS-autouncle.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/autouncle-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T07:43:21.338Z",
+    "modifiedAt": "2026-12-06T10:16:08.287Z"
   },
   {
     "id": "autovit-scraper",
@@ -12246,6 +12821,29 @@
     "status": "public",
     "createdAt": "2026-09-02T20:32:17.679Z",
     "modifiedAt": "2026-09-03T10:05:07.642Z"
+  },
+  {
+    "id": "bolha-scraper",
+    "title": "Bolha.com (Slovenia)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Slovenian classifieds by search or category, with optional full details and seller profile.",
+    "outputs": [
+      "price",
+      "location",
+      "condition",
+      "car data",
+      "seller",
+      "photos"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-P8L9wZBfwDcOvIPAw-UHAyqOjgB1-bolha.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/bolha-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T10:08:28.275Z",
+    "modifiedAt": "2026-12-06T11:48:20.212Z"
   },
   {
     "id": "bonhams-watch-auctions-scraper",
@@ -12526,6 +13124,29 @@
     "status": "public",
     "createdAt": "2026-11-24T10:09:02.302Z",
     "modifiedAt": "2026-11-28T14:03:00.373Z"
+  },
+  {
+    "id": "ceneo-scraper",
+    "title": "Ceneo.pl (Poland)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Polish price comparison: products with shop counts, ratings, specs and every shop offer.",
+    "outputs": [
+      "price PLN",
+      "shops",
+      "rating",
+      "specs",
+      "offers",
+      "shipping"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-9Al1zp70BEykR7aXP-BM7eZhGiER-ceneo.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/ceneo-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T06:43:59.596Z",
+    "modifiedAt": "2026-12-06T10:16:13.629Z"
   },
   {
     "id": "che168-scraper",
@@ -12813,6 +13434,52 @@
     "status": "public",
     "createdAt": "2026-07-22T08:30:16.286Z",
     "modifiedAt": "2026-07-22T14:13:45.108Z"
+  },
+  {
+    "id": "creative-market-scraper",
+    "title": "Creative Market",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Design assets with shop, price, license tiers, sales and reviews.",
+    "outputs": [
+      "title",
+      "shop",
+      "price",
+      "licenses",
+      "sales",
+      "rating"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-3parXDu8U7EmAnV23-5TKqBCzfTp-Creativemarketlogo.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/creative-market-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T22:17:31.304Z",
+    "modifiedAt": "2026-12-04T22:33:38.002Z"
+  },
+  {
+    "id": "dasweltauto-scraper",
+    "title": "dasweltauto.at (Austrian Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Austrian cars with price history, battery health, VIN, previous owners and dealer contact.",
+    "outputs": [
+      "price",
+      "battery health",
+      "VIN",
+      "owners",
+      "equipment",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-KhmvkBvKrqWXZ4euF-qlSdXXQpjm-dasweltauto.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/dasweltauto-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T21:52:45.341Z",
+    "modifiedAt": "2026-12-06T10:43:54.046Z"
   },
   {
     "id": "debijenkorf",
@@ -13547,6 +14214,50 @@
     "modifiedAt": "2026-10-06T19:09:25.459Z"
   },
   {
+    "id": "iherb-scraper",
+    "title": "iHerb",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "iHerb products with supplement facts, ingredients, prices by country, stock and reviews.",
+    "outputs": [
+      "price",
+      "stock",
+      "ingredients",
+      "supplement facts",
+      "reviews"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-I8Wv6Vv57W0mXRWaF-tAFWPr940N-iherb.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/iherb-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T10:49:43.987Z",
+    "modifiedAt": "2026-12-06T11:03:28.771Z"
+  },
+  {
+    "id": "ikea-product-scraper",
+    "title": "IKEA (7 countries)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "IKEA products with prices, Family offers, ratings and stock in seven countries.",
+    "outputs": [
+      "price",
+      "Family price",
+      "rating",
+      "reviews",
+      "stock"
+    ],
+    "icon": null,
+    "thumb": null,
+    "link": "https://apify.com/memo23/ikea-product-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:45:32.094Z",
+    "modifiedAt": "2026-12-07T11:47:45.997Z"
+  },
+  {
     "id": "indiamart-scraper",
     "title": "IndiaMART Suppliers",
     "category": "ecommerce",
@@ -13948,6 +14659,28 @@
     "modifiedAt": "2026-10-07T10:56:02.102Z"
   },
   {
+    "id": "made-in-china-scraper",
+    "title": "Made-in-China",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Products, suppliers and live buying requests from Made-in-China.com.",
+    "outputs": [
+      "product",
+      "price range",
+      "MOQ",
+      "supplier",
+      "buying request"
+    ],
+    "icon": null,
+    "thumb": null,
+    "link": "https://apify.com/memo23/made-in-china-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T10:44:05.083Z",
+    "modifiedAt": "2026-12-07T13:08:36.147Z"
+  },
+  {
     "id": "marktplaats-nl-scraper",
     "title": "Marktplaats.nl Classifieds",
     "category": "ecommerce",
@@ -14186,6 +14919,30 @@
     "modifiedAt": "2026-11-28T14:36:42.962Z"
   },
   {
+    "id": "nearcharger-scraper",
+    "title": "NearCharger (Slovakia & Czechia EVs)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Used electric cars with battery state of health, WLTP range, VIN and the dealer.",
+    "outputs": [
+      "price",
+      "battery",
+      "range",
+      "battery health",
+      "VIN",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-48edGyI8PQ3QNdT3F-CVy5g0BaK3-nearcharger-logo.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/nearcharger-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T20:28:10.153Z",
+    "modifiedAt": "2026-12-06T10:43:44.328Z"
+  },
+  {
     "id": "nettiauto-scraper",
     "title": "Nettiauto (Finland cars)",
     "category": "ecommerce",
@@ -14208,6 +14965,29 @@
     "status": "public",
     "createdAt": "2026-10-02T19:46:54.130Z",
     "modifiedAt": "2026-10-07T18:11:35.697Z"
+  },
+  {
+    "id": "newegg-scraper",
+    "title": "Newegg (US & Canada)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Newegg products with live prices, discounts, stock, sellers and specs.",
+    "outputs": [
+      "price",
+      "discount",
+      "stock",
+      "seller",
+      "shipping",
+      "rating"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-otSKPLZRICwFre7EU-vhUOaGvfK0-newegg.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/newegg-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T13:41:53.031Z",
+    "modifiedAt": "2026-12-07T20:32:08.993Z"
   },
   {
     "id": "njuskalo-scraper",
@@ -14349,6 +15129,29 @@
     "status": "public",
     "createdAt": "2026-07-23T15:45:14.673Z",
     "modifiedAt": "2026-07-23T17:37:52.506Z"
+  },
+  {
+    "id": "olx-ukraine-scraper",
+    "title": "OLX Ukraine",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "OLX.ua classifieds with UAH prices, GPS, business-seller flag and car and property attributes.",
+    "outputs": [
+      "title",
+      "price UAH",
+      "GPS",
+      "city",
+      "seller type",
+      "attributes"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-cgGGleGbxOIcxMhTa-Y1IxyT778n-olxv2.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/olx-ukraine-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T22:03:13.419Z",
+    "modifiedAt": "2026-12-07T11:58:03.151Z"
   },
   {
     "id": "oscaro-product-scraper",
@@ -14494,6 +15297,30 @@
     "modifiedAt": "2026-08-18T11:44:53.558Z"
   },
   {
+    "id": "pkw-de-scraper",
+    "title": "pkw.de (German Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "German car listings with range, photos and the dealer's imprint, hours and phones.",
+    "outputs": [
+      "price",
+      "mileage",
+      "power",
+      "range",
+      "equipment",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-H25vK8OsUNi3qq8b0-QBJHiSX2HP-pkw.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/pkw-de-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:51:24.264Z",
+    "modifiedAt": "2026-12-06T16:57:01.976Z"
+  },
+  {
     "id": "poshmark-scraper",
     "title": "Poshmark (active + sold)",
     "category": "ecommerce",
@@ -14517,6 +15344,30 @@
     "modifiedAt": "2026-11-28T14:34:05.257Z"
   },
   {
+    "id": "publix-scraper",
+    "title": "Publix (deals + store prices)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Publix products with store prices, BOGO deals, unit prices and stock.",
+    "outputs": [
+      "price",
+      "sale price",
+      "BOGO",
+      "unit price",
+      "stock",
+      "store"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-9p4GOIFk9GfVucchf-MEXHlChwC0-Publix_Retail_Logo.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/publix-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T06:45:31.793Z",
+    "modifiedAt": "2026-12-06T10:16:18.664Z"
+  },
+  {
     "id": "rakuten-scraper",
     "title": "Rakuten Ichiba (Japan)",
     "category": "ecommerce",
@@ -14538,6 +15389,29 @@
     "status": "public",
     "createdAt": "2026-11-23T12:52:13.456Z",
     "modifiedAt": "2026-11-28T14:34:01.290Z"
+  },
+  {
+    "id": "reverb-gear-scraper",
+    "title": "Reverb (music gear)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Guitars, synths, pedals and amps from Reverb with pricing, shipping and offers.",
+    "outputs": [
+      "brand",
+      "model",
+      "price",
+      "condition",
+      "shipping",
+      "shop"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-iOYlZ3lAjMbyK7T8x-Vhqapf6tPD-reverb.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/reverb-gear-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T22:02:42.298Z",
+    "modifiedAt": "2026-12-07T11:22:18.517Z"
   },
   {
     "id": "apify-ricardo-ch-scraper",
@@ -14966,6 +15840,29 @@
     "modifiedAt": "2026-11-28T14:34:19.487Z"
   },
   {
+    "id": "tcgplayer-scraper",
+    "title": "TCGplayer (card prices)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Trading card and sealed product prices for Pokémon, Magic, Yu-Gi-Oh! and more.",
+    "outputs": [
+      "market price",
+      "lowest listing",
+      "sellers",
+      "rarity",
+      "set"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-SaryftcgQWLly0Ea1-iZ3gp70Nfz-tcg.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/tcgplayer-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:56:04.281Z",
+    "modifiedAt": "2026-12-07T11:58:06.606Z"
+  },
+  {
     "id": "temu-scraper",
     "title": "Temu Products",
     "category": "ecommerce",
@@ -15035,6 +15932,28 @@
     "status": "public",
     "createdAt": "2026-11-27T14:50:42.846Z",
     "modifiedAt": "2026-11-27T21:05:32.621Z"
+  },
+  {
+    "id": "therealreal-scraper",
+    "title": "TheRealReal",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Luxury consignment listings with asking price, retail estimate and sold comparables.",
+    "outputs": [
+      "price",
+      "retail estimate",
+      "sold comps",
+      "condition",
+      "measurements"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-dmQNPxYaOmntkZbke-wx3V1BG4iV-trr.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/therealreal-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T13:38:15.554Z",
+    "modifiedAt": "2026-12-07T13:40:07.277Z"
   },
   {
     "id": "tiktok-product-supplier-finder",
@@ -15357,6 +16276,29 @@
     "modifiedAt": "2026-12-01T21:32:03.315Z"
   },
   {
+    "id": "tipcars-scraper",
+    "title": "TipCars.com (Czech Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Czech dealer cars with battery health and certificate, VIN and dealer details.",
+    "outputs": [
+      "price",
+      "VAT",
+      "battery health",
+      "range",
+      "VIN",
+      "dealer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-9eIo6dQaJCwgGSyUA-6uJGkeuYqy-tipcars.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/tipcars-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:37:20.072Z",
+    "modifiedAt": "2026-12-07T07:38:28.204Z"
+  },
+  {
     "id": "tokopedia-scraper",
     "title": "Tokopedia (Indonesia)",
     "category": "ecommerce",
@@ -15381,6 +16323,29 @@
     "modifiedAt": "2026-09-25T07:05:12.652Z"
   },
   {
+    "id": "trademe-nz-scraper",
+    "title": "Trade Me (New Zealand)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Trade Me Marketplace, Motors, Property and Jobs listings with optional full details.",
+    "outputs": [
+      "title",
+      "price",
+      "region",
+      "condition",
+      "seller rating",
+      "specs"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-Ssb1RzM3fLcJVesND-zjuaxwBJOp-trademe.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/trademe-nz-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:34:42.930Z",
+    "modifiedAt": "2026-12-07T11:15:00.397Z"
+  },
+  {
     "id": "trendyol-scraper",
     "title": "Trendyol (Turkey) Products + Reviews",
     "category": "ecommerce",
@@ -15403,6 +16368,28 @@
     "status": "public",
     "createdAt": "2026-07-02T14:26:29.960Z",
     "modifiedAt": "2026-07-08T16:27:55.132Z"
+  },
+  {
+    "id": "vestiaire-collective-scraper",
+    "title": "Vestiaire Collective",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Luxury resale listings in 23 countries with condition, likes, seller and authentication.",
+    "outputs": [
+      "price",
+      "condition",
+      "likes",
+      "seller",
+      "authenticated"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-5KplBN5ZcHU7Sb2q7-KzHfzR92CS-vestiare.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/vestiaire-collective-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T22:07:10.808Z",
+    "modifiedAt": "2026-12-07T11:21:07.457Z"
   },
   {
     "id": "apify-vinted-scraper",
@@ -15617,6 +16604,29 @@
     "status": "public",
     "createdAt": "2026-07-08T10:37:53.402Z",
     "modifiedAt": "2026-07-15T09:06:02.786Z"
+  },
+  {
+    "id": "woocommerce-products-scraper",
+    "title": "WooCommerce Products",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Products from any WooCommerce store with prices, SKUs, stock and attributes.",
+    "outputs": [
+      "price",
+      "discount",
+      "SKU",
+      "stock",
+      "attributes",
+      "rating"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-WhDIQ1Nmy1NeD4fN1-kpzth2atBh-woo.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/woocommerce-products-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T07:49:53.091Z",
+    "modifiedAt": "2026-12-06T10:16:39.405Z"
   },
   {
     "id": "woolworths-scraper",
@@ -16824,6 +17834,29 @@
     "modifiedAt": "2026-07-13T15:53:57.481Z"
   },
   {
+    "id": "rotten-tomatoes-scraper",
+    "title": "Rotten Tomatoes",
+    "category": "reviews",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Movies and TV with Tomatometer and Popcornmeter scores, critics consensus and reviews.",
+    "outputs": [
+      "Tomatometer",
+      "Popcornmeter",
+      "consensus",
+      "cast",
+      "streaming",
+      "reviews"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-iQNlNRFuY8nSFWzKf-JgLgOdc1UD-rotten-tomatoes-logo.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/rotten-tomatoes-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:34:32.926Z",
+    "modifiedAt": "2026-12-07T11:17:37.731Z"
+  },
+  {
     "id": "shopee-reviews-scraper",
     "title": "Shopee Reviews (8 markets)",
     "category": "reviews",
@@ -16869,6 +17902,28 @@
     "status": "public",
     "createdAt": "2026-11-28T19:34:46.340Z",
     "modifiedAt": "2026-11-28T20:48:40.024Z"
+  },
+  {
+    "id": "sitejabber-reviews-scraper",
+    "title": "Sitejabber Reviews",
+    "category": "reviews",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Business reviews with star breakdowns, sub-ratings, verified badges and replies.",
+    "outputs": [
+      "rating",
+      "review text",
+      "sub-ratings",
+      "verified",
+      "reply"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-PBkUfkpOlBn9BFChk-k9KIzRUKvN-sitejabber.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/sitejabber-reviews-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:46:52.561Z",
+    "modifiedAt": "2026-12-07T20:35:25.938Z"
   },
   {
     "id": "skyscanner-hotel-reviews-scraper",
@@ -17277,6 +18332,29 @@
     "modifiedAt": "2026-03-24T20:52:17.634Z"
   },
   {
+    "id": "wolt-restaurant-scraper",
+    "title": "Wolt Restaurants & Menus",
+    "category": "reviews",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Wolt restaurants and full menus with ratings, fees, hours and dish prices.",
+    "outputs": [
+      "rating",
+      "delivery fee",
+      "hours",
+      "phone",
+      "menu",
+      "dish price"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-bAVUmfYc6BDOdEsH5-1dXNfx23UI-wolt.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/wolt-restaurant-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T13:38:57.090Z",
+    "modifiedAt": "2026-12-07T20:34:33.922Z"
+  },
+  {
     "id": "yandex-maps-reviews-scraper",
     "title": "Yandex Maps Reviews",
     "category": "reviews",
@@ -17683,6 +18761,29 @@
     "modifiedAt": "2026-07-14T04:00:31.065Z"
   },
   {
+    "id": "bing-maps-scraper",
+    "title": "Bing Maps",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Local businesses on Bing Maps with phone, website, rating, hours and coordinates.",
+    "outputs": [
+      "name",
+      "category",
+      "phone",
+      "website",
+      "rating",
+      "hours"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-A6jWsIon1NqrOjTyH-5Wxl3cRQ8y-bing-maps-logo-png_seeklogo-432386.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/bing-maps-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:30:12.348Z",
+    "modifiedAt": "2026-12-06T21:42:09.050Z"
+  },
+  {
     "id": "bizbuysell",
     "title": "BizBuySell Business Listings",
     "category": "business",
@@ -17990,6 +19091,29 @@
     "modifiedAt": "2026-11-08T10:12:31.895Z"
   },
   {
+    "id": "company-enrichment-scraper",
+    "title": "Company Enrichment",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Turns domains, URLs or work emails into company profiles with tech stack and contacts.",
+    "outputs": [
+      "company",
+      "tech stack",
+      "email provider",
+      "socials",
+      "emails",
+      "phones"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-FClUcdY5OtbC3HzIG-6QiH9xVN4j-companyenrich_logo.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/company-enrichment-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T07:49:24.216Z",
+    "modifiedAt": "2026-12-06T10:16:31.569Z"
+  },
+  {
     "id": "comparably-cheerio-scraper",
     "title": "Comparably.com Reviews and Stats",
     "category": "business",
@@ -18292,6 +19416,29 @@
     "modifiedAt": "2026-07-14T04:02:18.301Z"
   },
   {
+    "id": "email-deliverability-dns-scanner",
+    "title": "Email Deliverability Scanner",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Bulk check of MX, SPF, DKIM, DMARC, BIMI and SSL, with a 0-100 health score.",
+    "outputs": [
+      "MX",
+      "SPF",
+      "DKIM",
+      "DMARC",
+      "SSL expiry",
+      "health score"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-KmZgRfedkR9c1xvK7-S3ITYnrwaH-lemlist.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/email-deliverability-dns-scanner",
+    "status": "public",
+    "createdAt": "2026-12-06T11:56:56.748Z",
+    "modifiedAt": "2026-12-06T12:05:40.579Z"
+  },
+  {
     "id": "email-finder",
     "title": "Email Finder & Verifier (bulk)",
     "category": "business",
@@ -18430,6 +19577,29 @@
     "status": "public",
     "createdAt": "2026-11-25T15:06:04.892Z",
     "modifiedAt": "2026-11-28T14:34:51.869Z"
+  },
+  {
+    "id": "euipo-trademarks-scraper",
+    "title": "EUIPO Trademarks (eSearch)",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "EU trademarks by keyword, number, owner, Nice class or status.",
+    "outputs": [
+      "mark",
+      "owner",
+      "representative",
+      "Nice classes",
+      "filing",
+      "expiry"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-d98pU4DlE2ylyvB9O-fFtLcxGWqm-euipo.jpg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/euipo-trademarks-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T06:39:51.815Z",
+    "modifiedAt": "2026-12-06T10:16:11.072Z"
   },
   {
     "id": "europages-scraper",
@@ -20824,6 +21994,29 @@
     "modifiedAt": "2026-09-17T11:10:41.513Z"
   },
   {
+    "id": "spokeo-scraper",
+    "title": "Spokeo (people search)",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "US people search, reverse phone and reverse address lookup on Spokeo.",
+    "outputs": [
+      "name",
+      "phones",
+      "carrier",
+      "address",
+      "residents",
+      "property"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-Pmlnbiyqogb0Cbfuj-5sUNh9kmXh-spokeo-logo-png_seeklogo-332706.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/spokeo-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T22:23:05.408Z",
+    "modifiedAt": "2026-12-07T06:55:50.709Z"
+  },
+  {
     "id": "spyfu-scraper",
     "title": "SpyFu",
     "category": "business",
@@ -20991,6 +22184,28 @@
     "modifiedAt": "2026-10-07T18:11:37.880Z"
   },
   {
+    "id": "tech-stack-lookup",
+    "title": "Tech Stack Lookup",
+    "category": "business",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "What any website runs on: CMS, ecommerce, analytics, CDN, hosting and payments.",
+    "outputs": [
+      "technology",
+      "category",
+      "version",
+      "confidence"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-ArAcPEGz82iEsBWvn-3E7blhRgc2-tech-stack-logo.svg.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/tech-stack-lookup",
+    "status": "public",
+    "createdAt": "2026-10-04T05:52:58.676Z",
+    "modifiedAt": "2026-12-06T10:43:39.046Z"
+  },
+  {
     "id": "telecontact-scraper",
     "title": "Telecontact (Morocco)",
     "category": "business",
@@ -21153,6 +22368,30 @@
     "status": "public",
     "createdAt": "2026-07-28T13:46:08.466Z",
     "modifiedAt": "2026-07-28T14:52:21.052Z"
+  },
+  {
+    "id": "transentreprise-scraper",
+    "title": "Transentreprise (French businesses for sale)",
+    "category": "business",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "French businesses and premises for sale or lease, with turnover and headcount.",
+    "outputs": [
+      "price",
+      "turnover",
+      "headcount",
+      "location",
+      "sector",
+      "agency"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-u6NcSP5LEoaSmzUEj-FLpz0hrtyT-transentreprise_logo.jpeg",
+    "thumb": null,
+    "link": "https://apify.com/memo23/transentreprise-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T08:20:43.960Z",
+    "modifiedAt": "2026-12-07T12:36:44.370Z"
   },
   {
     "id": "truepeoplesearch-people-search-scraper",
@@ -21482,6 +22721,28 @@
     "status": "public",
     "createdAt": "2026-11-29T22:17:27.221Z",
     "modifiedAt": "2026-12-01T13:32:12.262Z"
+  },
+  {
+    "id": "username-osint-scanner",
+    "title": "Username OSINT Scanner",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Finds public accounts for a username across 300 to 3,000+ sites.",
+    "outputs": [
+      "site",
+      "profile URL",
+      "bio",
+      "followers",
+      "avatar"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-VkgfpDoGeAIi4C37b-nm5baCP7fv-osnt.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/username-osint-scanner",
+    "status": "public",
+    "createdAt": "2026-12-06T11:43:31.466Z",
+    "modifiedAt": "2026-12-06T11:49:40.762Z"
   },
   {
     "id": "usphonebook-scraper",
@@ -22102,6 +23363,28 @@
     "status": "public",
     "createdAt": "2026-08-23T12:08:35.253Z",
     "modifiedAt": "2026-11-01T21:36:35.586Z"
+  },
+  {
+    "id": "ai-search-visibility-geo-audit",
+    "title": "AI Search Visibility Audit",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Checks how ready a site is for AI search: crawler rules, llms.txt, schema and a 0-100 score.",
+    "outputs": [
+      "AI crawler rules",
+      "llms.txt",
+      "schema",
+      "GEO score",
+      "recommendations"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-tfZxQICJlfeGg6PUf-Sn9RvaQREx-ai_search.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/ai-search-visibility-geo-audit",
+    "status": "public",
+    "createdAt": "2026-12-06T12:30:46.890Z",
+    "modifiedAt": "2026-12-06T21:45:08.819Z"
   },
   {
     "id": "ai-visibility-tracker",
@@ -22730,30 +24013,6 @@
     "modifiedAt": "2026-07-13T19:21:43.290Z"
   },
   {
-    "id": "equibase-us-horse-racing-scraper",
-    "title": "Equibase US Horse Racing",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "US horse-racing data from Equibase — race, horse, jockey, odds and results.",
-    "outputs": [
-      "race",
-      "horse",
-      "jockey",
-      "odds",
-      "result",
-      "track"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-VtBIrlfrk5xZUfSBN-WQBCzGhrjR-equibase.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/equibase-us-horse-racing-scraper",
-    "status": "public",
-    "createdAt": "2026-10-17T20:31:57.427Z",
-    "modifiedAt": "2026-10-30T09:35:35.726Z"
-  },
-  {
     "id": "espn-scraper",
     "title": "ESPN (scores, odds, injuries)",
     "category": "other",
@@ -22871,6 +24130,29 @@
     "modifiedAt": "2026-11-03T10:55:34.408Z"
   },
   {
+    "id": "flightaware-tracker-scraper",
+    "title": "FlightAware Flight Tracker",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Live flights and airport boards by flight or airport code, with gates, delays and position.",
+    "outputs": [
+      "status",
+      "gates",
+      "times",
+      "delay",
+      "aircraft",
+      "position"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-NdN86aCGtqvegygJU-Tdw75HX78E-flightware.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/flightaware-tracker-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:40:47.374Z",
+    "modifiedAt": "2026-12-07T20:36:47.318Z"
+  },
+  {
     "id": "freepik-scraper",
     "title": "Freepik",
     "category": "other",
@@ -22893,6 +24175,29 @@
     "status": "public",
     "createdAt": "2026-11-29T15:13:50.363Z",
     "modifiedAt": "2026-11-29T21:48:55.950Z"
+  },
+  {
+    "id": "gametime-scraper",
+    "title": "Gametime (tickets)",
+    "category": "other",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Gametime events with seat-level tickets and all-in prices.",
+    "outputs": [
+      "event",
+      "venue",
+      "section",
+      "price",
+      "performer"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-eAy6I6CmfSIWz8xsi-qbnlap6lLL-gametime.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/gametime-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:47:35.887Z",
+    "modifiedAt": "2026-12-07T12:33:30.125Z"
   },
   {
     "id": "gasbuddy-fuel-prices-scraper",
@@ -22988,6 +24293,29 @@
     "status": "public",
     "createdAt": "2026-10-04T05:48:41.296Z",
     "modifiedAt": "2026-11-02T14:02:27.157Z"
+  },
+  {
+    "id": "google-finance-scraper",
+    "title": "Google Finance",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Prices, ranges, market cap, P/E, dividends, profiles and news for stocks, ETFs, crypto and forex.",
+    "outputs": [
+      "price",
+      "change",
+      "market cap",
+      "P/E",
+      "dividend",
+      "news"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-24GtzJ0dVW4iQcipk-KlKF0EuuUa-google_finance_logo.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/google-finance-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:31:17.034Z",
+    "modifiedAt": "2026-12-06T21:39:40.977Z"
   },
   {
     "id": "google-flights-scraper",
@@ -23249,6 +24577,28 @@
     "modifiedAt": "2026-11-02T14:02:19.516Z"
   },
   {
+    "id": "image-to-text-ocr-scraper",
+    "title": "Image to Text (OCR)",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Text, confidence and word positions from images and scanned PDFs in six languages.",
+    "outputs": [
+      "text",
+      "confidence",
+      "lines",
+      "words",
+      "boxes"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-b9bhnEtVD4Rt85b0k-c7GEq3pXmN-ocr.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/image-to-text-ocr-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:54:49.258Z",
+    "modifiedAt": "2026-12-06T10:16:23.896Z"
+  },
+  {
     "id": "instant-web-scraper",
     "title": "Instant Web Scraper",
     "category": "other",
@@ -23297,28 +24647,27 @@
     "modifiedAt": "2026-07-17T10:04:50.321Z"
   },
   {
-    "id": "kalshi-markets-api",
-    "title": "Kalshi Prediction Markets",
+    "id": "irctc-train-scraper",
+    "title": "IRCTC Trains (India)",
     "category": "other",
     "tech": [
-      "Apify",
-      "Crawlee"
+      "Apify"
     ],
-    "summary": "Kalshi prediction markets by keyword, event ticker or watchlist — yes/no quotes, spread, implied odds, volume and open interest.",
+    "summary": "Indian Railways trains between stations or by number, with fares by class and full route.",
     "outputs": [
-      "market",
-      "yes/no",
-      "spread",
-      "odds",
-      "volume",
-      "open interest"
+      "train",
+      "times",
+      "days",
+      "classes",
+      "fares INR",
+      "route"
     ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-j1ldXNcLURa4Y3De4-idr6I5v8SE-kalshi.png",
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-lj82zo9Xpbx5pV8Gm-sbbMvmz6C6-irctc-logo-rounded-square-glossy-icon-with-transparent-backgroun",
     "thumb": null,
-    "link": "https://apify.com/memo23/kalshi-markets-api",
+    "link": "https://apify.com/memo23/irctc-train-scraper",
     "status": "public",
-    "createdAt": "2026-08-27T21:57:55.839Z",
-    "modifiedAt": "2026-08-28T08:40:54.598Z"
+    "createdAt": "2026-12-03T21:59:27.767Z",
+    "modifiedAt": "2026-12-04T22:31:49.789Z"
   },
   {
     "id": "kayak-flights-scraper",
@@ -23342,6 +24691,29 @@
     "status": "public",
     "createdAt": "2026-11-23T09:50:50.011Z",
     "modifiedAt": "2026-11-28T14:34:42.771Z"
+  },
+  {
+    "id": "kiwi-flights-scraper",
+    "title": "Kiwi.com Flights",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Kiwi.com flights and fares with a cheapest-day price calendar.",
+    "outputs": [
+      "fare",
+      "airline",
+      "stops",
+      "duration",
+      "booking link",
+      "calendar"
+    ],
+    "icon": null,
+    "thumb": null,
+    "link": "https://apify.com/memo23/kiwi-flights-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T13:42:29.498Z",
+    "modifiedAt": "2026-12-07T13:43:40.946Z"
   },
   {
     "id": "kkday-scraper",
@@ -23388,6 +24760,29 @@
     "status": "public",
     "createdAt": "2026-11-14T08:19:11.341Z",
     "modifiedAt": "2026-11-28T14:33:32.220Z"
+  },
+  {
+    "id": "klook-activities-scraper",
+    "title": "Klook Activities & Tours",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Klook activities, tours and attraction tickets by keyword, city or link, in 40+ currencies.",
+    "outputs": [
+      "price",
+      "rating",
+      "reviews",
+      "bookings",
+      "duration",
+      "highlights"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-ayAvO5aHv0lHbp01e-JkdfM0PnzM-kllok.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/klook-activities-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T12:38:29.674Z",
+    "modifiedAt": "2026-12-07T11:16:35.749Z"
   },
   {
     "id": "copilot-search-scraper",
@@ -23529,6 +24924,28 @@
     "modifiedAt": "2026-10-07T18:11:38.886Z"
   },
   {
+    "id": "pagespeed-lighthouse-scraper",
+    "title": "PageSpeed & Lighthouse",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Bulk mobile and desktop audits with Core Web Vitals, category scores and top fixes.",
+    "outputs": [
+      "performance",
+      "Core Web Vitals",
+      "SEO",
+      "accessibility",
+      "opportunities"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-sAvUYNv2mJJPehpjn-GXqkcf7sxj-google-pagespeed-insights-1.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/pagespeed-lighthouse-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T07:48:22.738Z",
+    "modifiedAt": "2026-12-06T10:16:34.201Z"
+  },
+  {
     "id": "pdf-text-extractor",
     "title": "PDF Text Extractor (OCR + Markdown)",
     "category": "other",
@@ -23647,30 +25064,6 @@
     "modifiedAt": "2026-12-02T22:34:39.116Z"
   },
   {
-    "id": "polymarket-signals-scraper",
-    "title": "Polymarket Monitor + Whale Signals",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Polymarket into a trading-signal feed — watchlist any market by slug, track price and volume, plus whale & arbitrage signals.",
-    "outputs": [
-      "market",
-      "price",
-      "volume",
-      "whale",
-      "arbitrage",
-      "odds"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-96ReJ8P0XPyP2EYFf-aOP66RPayO-polymarket.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/polymarket-signals-scraper",
-    "status": "public",
-    "createdAt": "2026-07-10T22:35:02.357Z",
-    "modifiedAt": "2026-07-15T00:06:21.771Z"
-  },
-  {
     "id": "posh-events-scraper",
     "title": "Posh Events",
     "category": "other",
@@ -23695,6 +25088,28 @@
     "modifiedAt": "2026-11-02T14:02:23.677Z"
   },
   {
+    "id": "post-quantum-tls-checker",
+    "title": "Post-Quantum TLS Checker",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Checks sites for post-quantum key exchange, TLS versions and certificates, graded A+ to F.",
+    "outputs": [
+      "ML-KEM",
+      "TLS version",
+      "certificate expiry",
+      "grade",
+      "issues"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-hpSStBnfZsa3DaI7a-cJaKm8RD9m-logo.svg.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/post-quantum-tls-checker",
+    "status": "public",
+    "createdAt": "2026-12-06T07:47:15.263Z",
+    "modifiedAt": "2026-12-06T10:05:44.656Z"
+  },
+  {
     "id": "preply-scraper",
     "title": "Preply Tutors",
     "category": "other",
@@ -23716,29 +25131,6 @@
     "status": "public",
     "createdAt": "2026-11-14T21:23:10.142Z",
     "modifiedAt": "2026-11-28T14:33:46.316Z"
-  },
-  {
-    "id": "prizepicks-player-props",
-    "title": "PrizePicks Player Props",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Player prop lines from PrizePicks for every league on the board: player, stat and over/under.",
-    "outputs": [
-      "player",
-      "stat",
-      "line",
-      "tier",
-      "league"
-    ],
-    "icon": "https://images.apifyusercontent.com/LE0kPrZC1yRLwIpwE1_UBCGI0c4xH5cCMjlikBtVS3o/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItcW84b2J5ejNzWWtDNlk0RjAtOXlva3dpNWJHQS1wcml6ZXBpY2tzLmpwZWc.webp",
-    "thumb": null,
-    "link": "https://apify.com/memo23/prizepicks-player-props",
-    "status": "public",
-    "createdAt": "2026-11-15T21:52:01.775Z",
-    "modifiedAt": "2026-11-28T14:33:20.076Z"
   },
   {
     "id": "psychologytoday",
@@ -23930,6 +25322,29 @@
     "status": "public",
     "createdAt": "2026-06-22T19:47:48.148Z",
     "modifiedAt": "2026-06-23T20:26:50.354Z"
+  },
+  {
+    "id": "sam-gov-scraper",
+    "title": "SAM.gov Opportunities",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "US federal contract opportunities and awards with full text, contacts and deadlines.",
+    "outputs": [
+      "title",
+      "agency",
+      "NAICS",
+      "set-aside",
+      "deadline",
+      "contact"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-HavWRnkZp3JVFWWyP-cI5aGvzlqF-what-is-sam.gov__%281%29.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/sam-gov-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T07:40:35.887Z",
+    "modifiedAt": "2026-12-06T10:16:03.211Z"
   },
   {
     "id": "seats-aero-scraper",
@@ -24138,6 +25553,29 @@
     "status": "public",
     "createdAt": "2026-10-04T05:40:06.053Z",
     "modifiedAt": "2026-10-31T12:31:45.047Z"
+  },
+  {
+    "id": "stubhub-scraper",
+    "title": "StubHub (tickets)",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "StubHub events and resale listings with a price map by section and price changes between runs.",
+    "outputs": [
+      "event",
+      "get-in price",
+      "section",
+      "row",
+      "price",
+      "fees"
+    ],
+    "icon": null,
+    "thumb": null,
+    "link": "https://apify.com/memo23/stubhub-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T22:36:09.070Z",
+    "modifiedAt": "2026-12-07T13:00:34.069Z"
   },
   {
     "id": "flashscore-sofascore-tennis-scraper",
@@ -24492,6 +25930,53 @@
     "modifiedAt": "2026-11-28T23:21:04.421Z"
   },
   {
+    "id": "us-gov-bids-scraper",
+    "title": "US Gov Bids (16 portals)",
+    "category": "other",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Bids, RFPs and RFQs from 16 state, county and city portals in one schema.",
+    "outputs": [
+      "title",
+      "agency",
+      "portal",
+      "category",
+      "status",
+      "due date"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-58aXLqCuEIdcTBAAa-W5Fsnr9HUd-usa.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/us-gov-bids-scraper",
+    "status": "public",
+    "createdAt": "2026-12-06T07:45:15.732Z",
+    "modifiedAt": "2026-12-06T10:16:05.789Z"
+  },
+  {
+    "id": "usaspending-awards-scraper",
+    "title": "USAspending Awards",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "US federal contracts, grants and loans from USAspending.gov, with optional full details.",
+    "outputs": [
+      "recipient",
+      "amount",
+      "agency",
+      "NAICS",
+      "award type",
+      "dates"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-cpn49ZAh6OnmyHZYK-Rd3pbbAjuH-USA_Spending.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/usaspending-awards-scraper",
+    "status": "public",
+    "createdAt": "2026-12-07T11:47:20.794Z",
+    "modifiedAt": "2026-12-07T12:34:25.620Z"
+  },
+  {
     "id": "vdem-democracy-indices",
     "title": "V-Dem Democracy Indices",
     "category": "other",
@@ -24607,6 +26092,51 @@
     "modifiedAt": "2026-11-28T14:34:14.255Z"
   },
   {
+    "id": "wayback-machine-scraper",
+    "title": "Wayback Machine",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Historical snapshots of any page, with text, metadata and change-by-change diffs.",
+    "outputs": [
+      "snapshot",
+      "date",
+      "status",
+      "text",
+      "diff"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-XR9X0KhZqSHOAJ9kw-sQXTkmjaRl-wayback_machine.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/wayback-machine-scraper",
+    "status": "public",
+    "createdAt": "2026-12-03T07:48:49.325Z",
+    "modifiedAt": "2026-12-06T10:16:36.867Z"
+  },
+  {
+    "id": "waze-traffic-scraper",
+    "title": "Waze Traffic & Routes",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Live Waze alerts and jams for an area, route times between two points, and places.",
+    "outputs": [
+      "alert",
+      "jam",
+      "speed",
+      "route time",
+      "distance",
+      "place"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-vJoeyco2RsZIAO90p-KVfv80QbaQ-waze.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/waze-traffic-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T21:47:52.508Z",
+    "modifiedAt": "2026-12-06T10:43:09.018Z"
+  },
+  {
     "id": "website-change-monitor",
     "title": "Website Change Monitor",
     "category": "other",
@@ -24648,6 +26178,28 @@
     "status": "public",
     "createdAt": "2026-11-28T21:50:07.063Z",
     "modifiedAt": "2026-11-28T22:49:22.685Z"
+  },
+  {
+    "id": "website-screenshot-pdf-scraper",
+    "title": "Website Screenshot & PDF",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Full-page or viewport screenshots and PDFs of any list of URLs.",
+    "outputs": [
+      "PNG",
+      "JPEG",
+      "WebP",
+      "PDF",
+      "device"
+    ],
+    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-PvrcJMzu8soXcYFUt-HTxmxIWsST-screenshot.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/website-screenshot-pdf-scraper",
+    "status": "public",
+    "createdAt": "2026-12-04T14:53:01.560Z",
+    "modifiedAt": "2026-12-06T10:16:21.108Z"
   },
   {
     "id": "wizzair-scraper",
