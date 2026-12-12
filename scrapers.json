@@ -14166,7 +14166,7 @@
     "modifiedAt": "2026-11-23T07:26:20.965Z"
   },
   {
-    "id": "homedepot-scraper",
+    "id": "home-depot-scraper",
     "title": "Home Depot (products + stock)",
     "category": "ecommerce",
     "tech": [
@@ -14184,7 +14184,7 @@
     ],
     "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-be5ybXf4lAf3ZKv5C-Rh30qqoYT6-homedepot.webp",
     "thumb": null,
-    "link": "https://apify.com/memo23/homedepot-scraper",
+    "link": "https://apify.com/memo23/home-depot-scraper",
     "status": "public",
     "createdAt": "2026-10-20T20:14:23.696Z",
     "modifiedAt": "2026-11-08T10:32:30.647Z"
