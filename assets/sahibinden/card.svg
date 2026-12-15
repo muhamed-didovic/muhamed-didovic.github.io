@@ -21,8 +21,8 @@
   <!-- Left column: text -->
   <g transform="translate(80, 110)">
     <!-- Eyebrow pill -->
-    <rect x="0" y="0" width="280" height="44" rx="22" fill="#FFE000"/>
-    <text x="140" y="29" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">TURKEY REAL ESTATE SCRAPER</text>
+    <rect x="0" y="0" width="330" height="44" rx="22" fill="#FFE000"/>
+    <text x="165" y="29" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">TURKEY REAL ESTATE SCRAPER</text>
 
     <!-- Title -->
     <text x="0" y="110" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">Sahibinden</text>
@@ -54,8 +54,8 @@
   <!-- Right column: house motif -->
   <g transform="translate(880, 180)" filter="url(#cardShadow)">
     <rect x="-140" y="-40" width="280" height="320" rx="24" fill="#FFE000"/>
-    <!-- House -->
-    <g transform="translate(0, 40)">
+    <!-- House, centred in the tile (tile -40..280, house -80..130 before the shift) -->
+    <g transform="translate(0, 95)">
       <path d="M -100 0 L 0 -80 L 100 0 L 100 10 L 0 -70 L -100 10 Z" fill="#1a1a1a"/>
       <rect x="-85" y="0" width="170" height="130" rx="6" fill="#1a1a1a"/>
       <rect x="-25" y="60" width="50" height="70" rx="3" fill="#FFE000"/>
