@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <text x="640" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="36" font-weight="800" fill="#ffffff" text-anchor="middle">How Product Schema Scraper Works</text>
+  <text x="640" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1" text-anchor="middle">Turn product pages, category links, and XML sitemaps into clean, normalized e-commerce records</text>
+
+  <!-- Step 1 -->
+  <rect x="64" y="210" width="260" height="360" rx="22" fill="#1e293b" stroke="#2dd4bf" stroke-width="2.5"/>
+  <rect x="64" y="210" width="260" height="68" rx="22" fill="url(#hdr)"/>
+  <rect x="64" y="252" width="260" height="26" fill="url(#hdr)"/>
+  <text x="194" y="254" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">1. Provide URLs</text>
+  <text x="194" y="346" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#f8fafc" text-anchor="middle">Product Pages</text>
+  <text x="194" y="378" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">Category &amp; Store URLs</text>
+  <text x="194" y="410" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">XML Sitemaps &amp; Indexes</text>
+  <rect x="96" y="468" width="196" height="58" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="194" y="503" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#99f6e4" text-anchor="middle">Optional Link Filter</text>
+
+  <path d="M332 390 L358 390 M349 380 L358 390 L349 400" stroke="#2dd4bf" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="366" y="210" width="260" height="360" rx="22" fill="#1e293b" stroke="#2dd4bf" stroke-width="2.5"/>
+  <rect x="366" y="210" width="260" height="68" rx="22" fill="url(#hdr)"/>
+  <rect x="366" y="252" width="260" height="26" fill="url(#hdr)"/>
+  <text x="496" y="254" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">2. Extract Schema</text>
+  <text x="496" y="346" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#f8fafc" text-anchor="middle">JSON-LD Priority</text>
+  <text x="496" y="378" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">Microdata Fallback</text>
+  <text x="496" y="410" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">OpenGraph Product Tags</text>
+  <rect x="398" y="468" width="196" height="58" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="496" y="503" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#99f6e4" text-anchor="middle">ProductGroup Variants</text>
+
+  <path d="M634 390 L660 390 M651 380 L660 390 L651 400" stroke="#2dd4bf" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="668" y="210" width="260" height="360" rx="22" fill="#1e293b" stroke="#2dd4bf" stroke-width="2.5"/>
+  <rect x="668" y="210" width="260" height="68" rx="22" fill="url(#hdr)"/>
+  <rect x="668" y="252" width="260" height="26" fill="url(#hdr)"/>
+  <text x="798" y="254" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">3. Normalize Fields</text>
+  <text x="798" y="346" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#f8fafc" text-anchor="middle">Prices &amp; Currency</text>
+  <text x="798" y="378" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">Stock, Condition &amp; Ratings</text>
+  <text x="798" y="410" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">SKUs, GTINs, MPN &amp; Images</text>
+  <rect x="700" y="468" width="196" height="58" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="798" y="503" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#99f6e4" text-anchor="middle">Deduplicated Rows</text>
+
+  <path d="M936 390 L962 390 M953 380 L962 390 L953 400" stroke="#2dd4bf" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="970" y="210" width="246" height="360" rx="22" fill="#1e293b" stroke="#2dd4bf" stroke-width="2.5"/>
+  <rect x="970" y="210" width="246" height="68" rx="22" fill="url(#hdr)"/>
+  <rect x="970" y="252" width="246" height="26" fill="url(#hdr)"/>
+  <text x="1093" y="254" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">4. Export Dataset</text>
+  <text x="1093" y="346" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#f8fafc" text-anchor="middle">Structured Product Rows</text>
+  <text x="1093" y="378" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">JSON, CSV &amp; Excel</text>
+  <text x="1093" y="410" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" fill="#cbd5e1" text-anchor="middle">Format &amp; Stock Summary</text>
+  <rect x="1000" y="468" width="186" height="58" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="1093" y="503" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#99f6e4" text-anchor="middle">Pay Per Saved Item</text>
+
+  <text x="640" y="656" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1" text-anchor="middle">No login or API key needed  |  Automatic retries  |  Ready for price monitoring, catalog ingestion, and AI agents</text>
+</svg>
