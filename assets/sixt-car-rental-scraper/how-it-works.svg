@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="55%" stop-color="#1d1c1b"/>
+      <stop offset="100%" stop-color="#2a1d14"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7e1f"/>
+      <stop offset="100%" stop-color="#e64d00"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252529"/>
+      <stop offset="100%" stop-color="#1c1c20"/>
+    </linearGradient>
+
+    <linearGradient id="badgeOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a30"/>
+      <stop offset="100%" stop-color="#de4700"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="80" result="blur"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- Subtle warm ambient glow -->
+  <circle cx="1360" cy="140" r="240" fill="#ff6600" opacity="0.16" filter="url(#glow)"/>
+  <circle cx="180" cy="790" r="210" fill="#ff6600" opacity="0.10" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <rect x="80" y="64" width="12" height="58" rx="6" fill="url(#accent)"/>
+  <text x="112" y="106" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    How Sixt Car Rental Scraper Works
+  </text>
+  <text x="112" y="146" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="400" fill="#b8b8c2">
+    From airport code or city to live fleet pricing, Pay Now vs Pay Later comparison, and branch metadata
+  </text>
+
+  <!-- Top pill badge -->
+  <rect x="1282" y="76" width="238" height="46" rx="23" fill="#2d2018" stroke="#ff7314" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="1401" y="106" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#ff9447">
+    No Login Required
+  </text>
+
+  <!-- Step connectors -->
+  <g stroke="#ff7314" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <line x1="406" y1="382" x2="444" y2="382"/>
+    <polygon points="444,373 460,382 444,391" fill="#ff7314" stroke="none"/>
+
+    <line x1="776" y1="382" x2="814" y2="382"/>
+    <polygon points="814,373 830,382 814,391" fill="#ff7314" stroke="none"/>
+
+    <line x1="1146" y1="382" x2="1184" y2="382"/>
+    <polygon points="1184,373 1200,382 1184,391" fill="#ff7314" stroke="none"/>
+  </g>
+
+  <!-- CARD 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="80" y="210" width="322" height="390" rx="24" fill="url(#cardBg)" stroke="#383842" stroke-width="1.5"/>
+    <rect x="108" y="242" width="52" height="52" rx="14" fill="url(#badgeOrange)"/>
+    <text x="134" y="277" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">1</text>
+
+    <text x="108" y="338" font-family="Inter, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Choose Itinerary</text>
+    <text x="108" y="370" font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#a7a7b3">Airport, city, or branch ID</text>
+
+    <g font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#e6e6ed">
+      <rect x="108" y="400" width="266" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="126" y="428" fill="#ff9447" font-weight="700">MUC</text>
+      <text x="180" y="428" fill="#d4d4dc">Round-trip or One-way</text>
+
+      <rect x="108" y="458" width="266" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="126" y="486">Dates, times &amp; driver age</text>
+
+      <rect x="108" y="516" width="266" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="126" y="544">Currency &amp; locale (USD/EUR)</text>
+    </g>
+  </g>
+
+  <!-- CARD 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="462" y="210" width="310" height="390" rx="24" fill="url(#cardBg)" stroke="#383842" stroke-width="1.5"/>
+    <rect x="490" y="242" width="52" height="52" rx="14" fill="url(#badgeOrange)"/>
+    <text x="516" y="277" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">2</text>
+
+    <text x="490" y="338" font-family="Inter, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Live Fleet Quotes</text>
+    <text x="490" y="370" font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#a7a7b3">Every available vehicle class</text>
+
+    <g font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#e6e6ed">
+      <rect x="490" y="400" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="508" y="428">Pay Now (prepaid) totals</text>
+
+      <rect x="490" y="458" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="508" y="486">Pay Later flexible totals</text>
+
+      <rect x="490" y="516" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="508" y="544">Automatic retries built in</text>
+    </g>
+  </g>
+
+  <!-- CARD 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="832" y="210" width="310" height="390" rx="24" fill="url(#cardBg)" stroke="#383842" stroke-width="1.5"/>
+    <rect x="860" y="242" width="52" height="52" rx="14" fill="url(#badgeOrange)"/>
+    <text x="886" y="277" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">3</text>
+
+    <text x="860" y="338" font-family="Inter, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Filter &amp; Enrich</text>
+    <text x="860" y="370" font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#a7a7b3">Specs, policies &amp; branches</text>
+
+    <g font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#e6e6ed">
+      <rect x="860" y="400" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="878" y="428">ACRISS, seats, bags, EV</text>
+
+      <rect x="860" y="458" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="878" y="486">Mileage caps &amp; upgrades</text>
+
+      <rect x="860" y="516" width="254" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="878" y="544">Branch hours &amp; deposits</text>
+    </g>
+  </g>
+
+  <!-- CARD 4 -->
+  <g filter="url(#cardShadow)">
+    <rect x="1202" y="210" width="318" height="390" rx="24" fill="url(#cardBg)" stroke="#ff7314" stroke-opacity="0.65" stroke-width="2"/>
+    <rect x="1230" y="242" width="52" height="52" rx="14" fill="url(#badgeOrange)"/>
+    <text x="1256" y="277" text-anchor="middle" font-family="Inter, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff">4</text>
+
+    <text x="1230" y="338" font-family="Inter, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Export Clean Data</text>
+    <text x="1230" y="370" font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#a7a7b3">Ready for BI, sheets &amp; AI</text>
+
+    <g font-family="Inter, -apple-system, sans-serif" font-size="17" fill="#e6e6ed">
+      <rect x="1230" y="400" width="262" height="44" rx="10" fill="#2d2018" stroke="#ff7314" stroke-opacity="0.45"/>
+      <text x="1248" y="428" font-weight="700" fill="#ffb17a">JSON · CSV · Excel</text>
+
+      <rect x="1230" y="458" width="262" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="1248" y="486">Pay Later surcharge %</text>
+
+      <rect x="1230" y="516" width="262" height="44" rx="10" fill="#17171a" stroke="#303038"/>
+      <text x="1248" y="544">Overview table &amp; MCP ready</text>
+    </g>
+  </g>
+
+  <!-- Bottom highlights bar -->
+  <rect x="80" y="666" width="1440" height="156" rx="22" fill="#19191d" stroke="#2f2f38" stroke-width="1.5"/>
+
+  <g font-family="Inter, -apple-system, sans-serif">
+    <!-- Highlight 1 -->
+    <text x="132" y="726" font-size="34" font-weight="800" fill="#ff7e1f">2× Rates</text>
+    <text x="132" y="762" font-size="18" font-weight="600" fill="#ffffff">Pay Now vs Pay Later</text>
+    <text x="132" y="790" font-size="15" fill="#9e9eaa">Exact surcharge amount &amp; % per vehicle</text>
+
+    <line x1="440" y1="696" x2="440" y2="792" stroke="#2f2f38" stroke-width="1.5"/>
+
+    <!-- Highlight 2 -->
+    <text x="488" y="726" font-size="34" font-weight="800" fill="#ff7e1f">Global</text>
+    <text x="488" y="762" font-size="18" font-weight="600" fill="#ffffff">Airports, Cities &amp; One-Way</text>
+    <text x="488" y="790" font-size="15" fill="#9e9eaa">MUC, FRA, LHR, MIA, LAX &amp; thousands more</text>
+
+    <line x1="825" y1="696" x2="825" y2="792" stroke="#2f2f38" stroke-width="1.5"/>
+
+    <!-- Highlight 3 -->
+    <text x="872" y="726" font-size="34" font-weight="800" fill="#ff7e1f">12+</text>
+    <text x="872" y="762" font-size="18" font-weight="600" fill="#ffffff">Currencies &amp; 8 Locales</text>
+    <text x="872" y="790" font-size="15" fill="#9e9eaa">USD, EUR, GBP, CHF, CAD, AUD &amp; more</text>
+
+    <line x1="1158" y1="696" x2="1158" y2="792" stroke="#2f2f38" stroke-width="1.5"/>
+
+    <!-- Highlight 4 -->
+    <text x="1202" y="726" font-size="34" font-weight="800" fill="#ff7e1f">$0.002</text>
+    <text x="1202" y="762" font-size="18" font-weight="600" fill="#ffffff">Per Saved Offer</text>
+    <text x="1202" y="790" font-size="15" fill="#9e9eaa">+$0.005 start · no error billing</text>
+  </g>
+</svg>

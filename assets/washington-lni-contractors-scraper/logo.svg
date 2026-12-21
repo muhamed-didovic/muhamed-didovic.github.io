@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Washington evergreen / deep slate-emerald raised tile gradient -->
+    <linearGradient id="face" x1="0.14" y1="0" x2="0.86" y2="1">
+      <stop offset="0%" stop-color="#2E7559"/>
+      <stop offset="52%" stop-color="#194B3A"/>
+      <stop offset="100%" stop-color="#0D2921"/>
+    </linearGradient>
+
+    <!-- Soft top-third sheen -->
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Warm Washington gold gradient -->
+    <linearGradient id="gold" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFE285"/>
+      <stop offset="55%" stop-color="#F2B632"/>
+      <stop offset="100%" stop-color="#D18A12"/>
+    </linearGradient>
+
+    <!-- Slate shield highlight -->
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6EEF0"/>
+    </linearGradient>
+
+    <!-- Top highlight arc on hard hat -->
+    <linearGradient id="hatHighlight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Dual shadow: wide soft + tight contact (desaturated evergreen-slate) -->
+    <filter id="lift" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="26" stdDeviation="22" flood-color="#0F201B" flood-opacity="0.34"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0F201B" flood-opacity="0.26"/>
+    </filter>
+
+    <!-- Glyph drop shadow so it lifts off the tile -->
+    <filter id="emboss" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#071913" flood-opacity="0.48"/>
+    </filter>
+
+    <clipPath id="tile">
+      <rect x="40" y="30" width="432" height="432" rx="104"/>
+    </clipPath>
+  </defs>
+
+  <g filter="url(#lift)">
+    <rect x="40" y="30" width="432" height="432" rx="104" fill="url(#face)"/>
+    <g clip-path="url(#tile)">
+      <rect x="40" y="30" width="432" height="432" fill="url(#gloss)"/>
+      <!-- Bevel pair: bright top rim + dark bottom rim -->
+      <rect x="40" y="30" width="432" height="432" rx="104" fill="none"
+            stroke="#ffffff" stroke-opacity="0.38" stroke-width="3"/>
+      <rect x="40" y="36" width="432" height="432" rx="104" fill="none"
+            stroke="#061712" stroke-opacity="0.48" stroke-width="5"/>
+    </g>
+  </g>
+
+  <g filter="url(#emboss)">
+    <!-- Subtle evergreen mountain peak silhouette behind card -->
+    <path d="M126 244 L214 134 L256 186 L296 142 L386 244 Z" fill="#FFFFFF" fill-opacity="0.14"/>
+
+    <!-- Raised golden hard hat centered cleanly -->
+    <path d="M140 250 C140 174 190 128 256 128 C322 128 372 174 372 250 Z" fill="url(#gold)"/>
+    <rect x="239" y="114" width="34" height="136" rx="17" fill="#FFE8A3"/>
+    <path d="M194 250 C194 202 208 164 224 146" fill="none" stroke="#C27B0F" stroke-opacity="0.36" stroke-width="10" stroke-linecap="round"/>
+    <path d="M318 250 C318 202 304 164 288 146" fill="none" stroke="#C27B0F" stroke-opacity="0.36" stroke-width="10" stroke-linecap="round"/>
+    <path d="M162 216 C172 170 208 144 256 144 C304 144 340 170 350 216" fill="none" stroke="url(#hatHighlight)" stroke-width="10" stroke-linecap="round"/>
+    <rect x="118" y="238" width="276" height="32" rx="16" fill="#F0AA22"/>
+    <rect x="124" y="241" width="264" height="10" rx="5" fill="#FFECA8" fill-opacity="0.68"/>
+
+    <!-- Clean white verified WA license credential card -->
+    <rect x="148" y="298" width="216" height="90" rx="22" fill="url(#cardGrad)"/>
+    <g fill="#194B3A">
+      <rect x="174" y="324" width="96" height="14" rx="7"/>
+      <rect x="174" y="350" width="68" height="12" rx="6" fill="#47635A" fill-opacity="0.72"/>
+    </g>
+    <!-- Verified gold-ringed evergreen checkmark badge -->
+    <circle cx="316" cy="343" r="26" fill="#1E6B4F"/>
+    <path d="M304 343 L312 352 L329 334" fill="none" stroke="#FFE285" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
