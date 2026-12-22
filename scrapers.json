@@ -3827,30 +3827,6 @@
     "modifiedAt": "2026-07-20T21:18:28.982Z"
   },
   {
-    "id": "ashby-jobs-scraper",
-    "title": "Ashby Jobs (any company)",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Every open job from any company on Ashby (jobs.ashbyhq.com) — paste a board URL or org slug, get the full board in one API call with company, title, and email contacts.",
-    "outputs": [
-      "company",
-      "title",
-      "location",
-      "department",
-      "email",
-      "apply link"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-TvhArelecxDxrXLgO-KsCNpeVniF-Ashby.jpeg",
-    "thumb": null,
-    "link": "https://apify.com/memo23/ashby-jobs-scraper",
-    "status": "public",
-    "createdAt": "2026-06-14T05:36:24.724Z",
-    "modifiedAt": "2026-06-15T11:58:11.672Z"
-  },
-  {
     "id": "bamboohr-scraper",
     "title": "BambooHR Jobs (any company)",
     "category": "jobs",
@@ -4019,27 +3995,6 @@
     "modifiedAt": "2026-11-03T13:35:33.067Z"
   },
   {
-    "id": "careerbliss-scraper",
-    "title": "Careerbliss.com · · Reviews & Jobs",
-    "category": "jobs",
-    "icon": "https://images.apifyusercontent.com/AFoZvxAFlWT-CGebHU7ACSmnT757npCPtVfiT3_CXrk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItcmJqTGJxeUphMWVPU1V3VVUtUUdlTEtnQXhzRS1jYXJlZXJibGlzc3MuanBlZw.webp",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Get comprehensive employee reviews from CareerBliss. Extracts detailed feedback including job titles, locations, and full comments.",
-    "outputs": [
-      "feedback including job titles",
-      "location",
-      "full comments"
-    ],
-    "link": "https://apify.com/memo23/careerbliss-scraper",
-    "status": "public",
-    "createdAt": "2026-01-04T21:28:46.441Z",
-    "modifiedAt": "2026-05-08T17:06:53.531Z"
-  },
-  {
     "id": "caterer-scraper",
     "title": "Caterer.com UK Hospitality Jobs",
     "category": "jobs",
@@ -4087,30 +4042,6 @@
     "status": "public",
     "createdAt": "2026-05-07T20:51:16.983Z",
     "modifiedAt": "2026-05-10T22:18:55.313Z"
-  },
-  {
-    "id": "cfy-scraper",
-    "title": "Community First Yorkshire Jobs",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Jobs and portfolio content from communityfirstyorkshire.org.uk via WP-JSON portfolio CPT — filter by taxonomy (default jobs).",
-    "outputs": [
-      "title",
-      "content",
-      "taxonomy",
-      "posted",
-      "organization",
-      "location"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-octykdMCvsfXz8dJP-cvhbvd5hVm-communityfirstyorkshire.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/cfy-scraper",
-    "status": "public",
-    "createdAt": "2026-05-19T23:10:51.805Z",
-    "modifiedAt": "2026-06-13T18:33:40.166Z"
   },
   {
     "id": "computrabajo-scraper",
@@ -4182,30 +4113,6 @@
     "status": "public",
     "createdAt": "2026-12-06T06:32:51.825Z",
     "modifiedAt": "2026-12-06T07:05:29.419Z"
-  },
-  {
-    "id": "cwjobs-scraper",
-    "title": "CWjobs UK Tech Jobs",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Every UK tech job on cwjobs.co.uk — JavaScript, DevOps, data, software engineering — with parsed salary bands (£min–£max).",
-    "outputs": [
-      "title",
-      "company",
-      "salary band",
-      "location",
-      "tech stack",
-      "description"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-R2qiJWdAZ4CMaKqF5-pmWxzBCAlj-cwjobs.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/cwjobs-scraper",
-    "status": "public",
-    "createdAt": "2026-05-15T10:00:50.327Z",
-    "modifiedAt": "2026-05-22T17:10:53.508Z"
   },
   {
     "id": "apify-dice-scraper-ppe",
@@ -4633,31 +4540,6 @@
     "modifiedAt": "2026-05-09T18:51:26.562Z"
   },
   {
-    "id": "goodmoves-scraper",
-    "title": "Goodmoves.org Jobs",
-    "category": "jobs",
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-WSBQwNxRgTP2erbbd-GjVINBDitg-goodmoves.jpg",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Scottish charity-sector job postings from Goodmoves.org — title, salary, workplace type, employer, posted and closing dates.",
-    "outputs": [
-      "title",
-      "salary",
-      "workplace type",
-      "employer",
-      "location",
-      "posted date",
-      "closing date"
-    ],
-    "link": "https://apify.com/memo23/goodmoves-scraper",
-    "status": "public",
-    "createdAt": "2026-05-08T21:24:52.685Z",
-    "modifiedAt": "2026-05-10T12:10:12.578Z"
-  },
-  {
     "id": "google-jobs-scraper",
     "title": "Google Jobs (aggregated feed)",
     "category": "jobs",
@@ -4823,54 +4705,6 @@
     "status": "public",
     "createdAt": "2026-07-12T03:24:44.992Z",
     "modifiedAt": "2026-07-15T00:26:59.961Z"
-  },
-  {
-    "id": "highlandjobs-scraper",
-    "title": "Highland Jobs (Scotland)",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Every Scottish Highlands & Islands vacancy from highlandjobs.scot via the public WP-JSON API — title, employer, location, salary.",
-    "outputs": [
-      "title",
-      "employer",
-      "location",
-      "salary",
-      "posted",
-      "deadline"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-XWAKaC4dOTlLKDI5u-UGT0W43oNR-THT-Logo-High-Res.jpg",
-    "thumb": null,
-    "link": "https://apify.com/memo23/highlandjobs-scraper",
-    "status": "public",
-    "createdAt": "2026-05-19T22:23:14.368Z",
-    "modifiedAt": "2026-05-22T22:50:41.735Z"
-  },
-  {
-    "id": "hijobs-scraper",
-    "title": "HIJOBS Scotland Highlands & Islands",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "hijobs.net — Scotland's Highlands & Islands jobs board — via the official HIJOBS mobile API. Title, employer, salary, location, hours.",
-    "outputs": [
-      "title",
-      "employer",
-      "salary",
-      "location",
-      "hours",
-      "posted"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-eKTs35b7fXQ7mLOcU-o07k1Wspbp-hijobs-0_275_2x.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/hijobs-scraper",
-    "status": "public",
-    "createdAt": "2026-06-05T10:24:17.149Z",
-    "modifiedAt": "2026-06-05T22:14:14.992Z"
   },
   {
     "id": "himalayas-jobs-scraper",
@@ -5843,30 +5677,6 @@
     "modifiedAt": "2026-08-18T14:14:31.856Z"
   },
   {
-    "id": "nhs-scraper",
-    "title": "NHS UK Jobs Scraper Richest Output",
-    "category": "jobs",
-    "icon": "https://images.apifyusercontent.com/Uy7wL4ixwrsRmHC86wD0gaNzYr7eDGGFR1oEvmQ98KU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItOXdqaFhLaG45RVFlcG90NXUtT0EzS2luYm1CYy1uaHMucG5n.webp",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "NHS UK job postings — clinical and non-clinical roles with salary band, location, contract type, apply link.",
-    "outputs": [
-      "vacancy ids",
-      "employer details",
-      "pay scheme/band",
-      "narrative sections summary",
-      "duties",
-      "about us"
-    ],
-    "link": "https://apify.com/memo23/nhs-scraper",
-    "status": "public",
-    "createdAt": "2025-09-30T14:37:17.327Z",
-    "modifiedAt": "2026-05-08T16:51:18.953Z"
-  },
-  {
     "id": "nofluffjobs",
     "title": "NoFluffJobs Job Listings",
     "category": "jobs",
@@ -6176,30 +5986,6 @@
     "status": "public",
     "createdAt": "2026-07-02T13:28:10.540Z",
     "modifiedAt": "2026-07-08T03:35:31.304Z"
-  },
-  {
-    "id": "s1jobs-scraper",
-    "title": "s1jobs.com Scottish Jobs",
-    "category": "jobs",
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-W28iRmd9Krgtrvdsp-1sDb1eizZx-S1Jobs-Logo-2024.png",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Scottish job postings (all sectors) from s1jobs.com — title, salary, employer, location with real lat/lng coordinates.",
-    "outputs": [
-      "title",
-      "salary",
-      "employer",
-      "location",
-      "lat/lng",
-      "sector"
-    ],
-    "link": "https://apify.com/memo23/s1jobs-scraper",
-    "status": "public",
-    "createdAt": "2026-05-08T22:31:57.870Z",
-    "modifiedAt": "2026-05-10T15:31:10.201Z"
   },
   {
     "id": "seek-scraper",
@@ -6604,30 +6390,6 @@
     "modifiedAt": "2026-05-08T16:32:50.894Z"
   },
   {
-    "id": "vassheffield-scraper",
-    "title": "VAS Sheffield Voluntary Jobs",
-    "category": "jobs",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Voluntary-sector vacancies from jobs.vas.org.uk (Voluntary Action Sheffield) via WP-JSON — title, sector taxonomy, posted date.",
-    "outputs": [
-      "title",
-      "organization",
-      "sector",
-      "location",
-      "posted",
-      "deadline"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-JEv9VIQsrf9oWivxC-4cCXzoos8D-vas.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/vassheffield-scraper",
-    "status": "public",
-    "createdAt": "2026-05-19T22:29:56.503Z",
-    "modifiedAt": "2026-05-23T21:37:33.510Z"
-  },
-  {
     "id": "warn-layoff-notices-scraper",
     "title": "WARN Layoff Notices (9 US states)",
     "category": "jobs",
@@ -6721,30 +6483,6 @@
     "status": "public",
     "createdAt": "2026-05-25T19:47:10.354Z",
     "modifiedAt": "2026-05-28T05:28:09.349Z"
-  },
-  {
-    "id": "werk-nl-cheerio",
-    "title": "Werk.nl · Search · Detail",
-    "category": "jobs",
-    "icon": "https://images.apifyusercontent.com/36NkeyIJaKrFjM7KYlTvlPQ3_7bYe1XJlESyeTTngj0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItNWFJbGMwd01sWUQ1dm5RSVItYUZ5SzRhYnFUVC1XZXJrLm5sXy5wbmc.webp",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Cheerio"
-    ],
-    "summary": "Dutch government job board Werk.nl — title, employer, salary, location, full description.",
-    "outputs": [
-      "job data including titles",
-      "price",
-      "location",
-      "employer details",
-      "contact information",
-      "requirements education"
-    ],
-    "link": "https://apify.com/memo23/werk-nl-cheerio",
-    "status": "public",
-    "createdAt": "2025-10-13T14:11:37.940Z",
-    "modifiedAt": "2026-05-08T15:53:34.556Z"
   },
   {
     "id": "weworkremotely-jobs-scraper",
@@ -7342,6 +7080,30 @@
     "modifiedAt": "2026-12-14T11:28:18.338Z"
   },
   {
+    "id": "discord-message-scraper",
+    "title": "Discord Messages & Members",
+    "category": "social",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Messages and members from Discord channels and threads you can access, with reactions and replies.",
+    "outputs": [
+      "message",
+      "author",
+      "timestamp",
+      "attachments",
+      "reactions",
+      "reply to"
+    ],
+    "icon": "https://images.apifyusercontent.com/ZiHtIS0m19MomE-ulCszKR9uOULZfYH0srvo0AptXaY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItcmJqTGJxeUphMWVPU1V3VVUtVkFUdkN4R3FXWS1kaXNjb3JkLXNxdWFyZS1jb2xvci1pY29uLndlYnA.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/discord-message-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T20:56:06.835Z",
+    "modifiedAt": "2026-12-20T20:56:06.835Z"
+  },
+  {
     "id": "discord-server-scraper",
     "title": "Discord Server",
     "category": "social",
@@ -7930,28 +7692,6 @@
     "status": "public",
     "createdAt": "2024-02-15T16:01:14.905Z",
     "modifiedAt": "2025-09-29T19:44:26.674Z"
-  },
-  {
-    "id": "facebook-search-pages",
-    "title": "Facebook Search — Pages",
-    "category": "social",
-    "icon": "facebook.png",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Facebook pages discovered via search — name, category, follower count, link to page.",
-    "outputs": [
-      "name",
-      "category",
-      "followers",
-      "url"
-    ],
-    "link": "https://apify.com/memo23/apify-facebook-page-search-scraper",
-    "status": "public",
-    "createdAt": "2024-02-24T12:49:02.987Z",
-    "modifiedAt": "2026-04-05T19:50:39.260Z"
   },
   {
     "id": "facebook-url-to-id",
@@ -9435,30 +9175,6 @@
     "modifiedAt": "2026-11-25T15:28:00.639Z"
   },
   {
-    "id": "linkedin-search-groups-scraper",
-    "title": "Linkedin Groups Search",
-    "category": "social",
-    "icon": "https://images.apifyusercontent.com/X2Ek7pl2GIv5kZMoMZTwCfhg2wZjjvpxjr2_55gXVBc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItSFBrQ01mVUNtdk1uZVV3Z2QtaGZtVlZyaGVPdi1saW5rZWRpbi5qcGVn.webp",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Gain structured LinkedIn group insights including IDs, public names, direct URLs, logos, member counts, and rich summaries, ready for analytics dashboards or CRM enrichment.",
-    "outputs": [
-      "ids",
-      "public names",
-      "direct urls",
-      "logos",
-      "member counts",
-      "rich summaries"
-    ],
-    "link": "https://apify.com/memo23/linkedin-search-groups-scraper",
-    "status": "public",
-    "createdAt": "2025-09-25T06:28:35.935Z",
-    "modifiedAt": "2026-04-28T21:39:14.679Z"
-  },
-  {
     "id": "linkedin-post-comments-scraper",
     "title": "LinkedIn Post Comments",
     "category": "social",
@@ -10388,30 +10104,6 @@
     "status": "public",
     "createdAt": "2026-05-10T21:02:35.151Z",
     "modifiedAt": "2026-05-18T22:54:37.690Z"
-  },
-  {
-    "id": "social-metrics-mcp-server",
-    "title": "Social Metrics MCP Server",
-    "category": "social",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "A hosted MCP server that hands AI agents Instagram, X and YouTube metrics for any account from one interface.",
-    "outputs": [
-      "account",
-      "platform",
-      "followers",
-      "engagement",
-      "views",
-      "source"
-    ],
-    "icon": "https://images.apifyusercontent.com/h_jw2-2Mg5gCr0-n8CdL1M5ChKQzAdIJkSs7jR4MPFc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItVVJMdEN1TkN1cVdzYUZQYW4tTzFiV0JmQmhEMi1sb2dvLnN2Zy5wbmc.webp",
-    "thumb": null,
-    "link": "https://apify.com/memo23/social-metrics-mcp-server",
-    "status": "public",
-    "createdAt": "2026-07-15T09:25:24.215Z",
-    "modifiedAt": "2026-10-01T06:24:16.100Z"
   },
   {
     "id": "socialblade-scraper",
@@ -11832,6 +11524,29 @@
     "modifiedAt": "2026-07-16T05:44:25.674Z"
   },
   {
+    "id": "x-twitter-articles-scraper",
+    "title": "X (Twitter) Articles",
+    "category": "social",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Long-form X Articles as Markdown, with headings, cover image, reading time and author metrics.",
+    "outputs": [
+      "title",
+      "markdown",
+      "word count",
+      "reading time",
+      "author",
+      "followers"
+    ],
+    "icon": "https://images.apifyusercontent.com/sWzFOOA-X9d1gIGepWulGo3YREIT7RhoKI-n1CH2-Gw/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItWHN3SmhVNnlxRWl0YUJZTjAtQmVmRGJZNFM1ZS14LWxvZ28tdHdpdHRlci1lbG9uLW11c2tfZGV6ZWVuXzIzNjRfY29sXzAucG5n.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/x-twitter-articles-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T20:55:53.054Z",
+    "modifiedAt": "2026-12-21T20:55:53.054Z"
+  },
+  {
     "id": "x-twitter-followers-scraper",
     "title": "X / Twitter Followers",
     "category": "social",
@@ -12967,6 +12682,30 @@
     "modifiedAt": "2026-07-08T14:02:24.084Z"
   },
   {
+    "id": "anibis-ch-scraper",
+    "title": "Anibis.ch (Switzerland)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Swiss classifieds with CHF price, canton, coordinates, seller profile and photos.",
+    "outputs": [
+      "title",
+      "price",
+      "canton",
+      "coordinates",
+      "seller",
+      "photos"
+    ],
+    "icon": "https://images.apifyusercontent.com/jB6QsT-hC5U0DdzJYVODEIxBibaMsXLYAVmnFzU89dY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItVzI4aVJtZDlLcmd0cnZkc3AtNkI4R0dRUnZVbi1hbmJpcy5qcGVn.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/anibis-ch-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:11:11.285Z",
+    "modifiedAt": "2026-12-20T22:11:11.285Z"
+  },
+  {
     "id": "antiquorum-watch-auctions-scraper",
     "title": "Antiquorum Watch Auctions",
     "category": "ecommerce",
@@ -13132,6 +12871,29 @@
     "status": "public",
     "createdAt": "2026-12-04T21:49:37.992Z",
     "modifiedAt": "2026-12-06T10:46:48.952Z"
+  },
+  {
+    "id": "autoplac-pl-scraper",
+    "title": "Autoplac.pl (Poland Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Polish vehicle listings with PLN price, year, mileage, fuel, gearbox and photos.",
+    "outputs": [
+      "price",
+      "year",
+      "mileage",
+      "fuel",
+      "gearbox",
+      "location"
+    ],
+    "icon": "https://images.apifyusercontent.com/Pet5-y5aVWKFH4bLAGogHycj2z7Svs6AaY6rZOfn65Y/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItTnJMdFVhcU1zUlZObEhPRjYtTnFieVRoUUFLbi1hdXRvcGxhYy5qcGc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/autoplac-pl-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:33:04.210Z",
+    "modifiedAt": "2026-12-20T22:33:04.210Z"
   },
   {
     "id": "autoscout24-scraper",
@@ -14493,30 +14255,6 @@
     "modifiedAt": "2026-11-28T20:55:40.792Z"
   },
   {
-    "id": "easyauto123-scraper",
-    "title": "Easyauto123",
-    "category": "ecommerce",
-    "icon": "https://images.apifyusercontent.com/z-GnTZTnga13mdCEicG-doFezmzAkio-upGzvZ1bgoQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItTnJMdFVhcU1zUlZObEhPRjYtdWJjUlBYdUFqUS1lYXN5YXV0bzEyMy5wbmc.webp",
-    "thumb": null,
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "easyauto123 used-car listings — make, model, year, price, mileage, location, photos.",
-    "outputs": [
-      "price",
-      "drive-away price",
-      "vin",
-      "rego",
-      "odometer",
-      "make/model/variant"
-    ],
-    "link": "https://apify.com/memo23/easyauto123-scraper",
-    "status": "public",
-    "createdAt": "2026-03-11T21:50:15.905Z",
-    "modifiedAt": "2026-05-08T16:23:05.177Z"
-  },
-  {
     "id": "ebay-search-scraper-ppe",
     "title": "eBay Active & Sold (17 markets)",
     "category": "ecommerce",
@@ -14939,6 +14677,30 @@
     "status": "public",
     "createdAt": "2026-12-07T11:08:16.188Z",
     "modifiedAt": "2026-12-14T11:28:46.795Z"
+  },
+  {
+    "id": "goo-net-scraper",
+    "title": "Goo-net (Japan Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Japanese used cars with total price, inspection, repair history, EV battery health and dealer contacts.",
+    "outputs": [
+      "price",
+      "total price",
+      "mileage",
+      "repair history",
+      "battery health",
+      "dealer"
+    ],
+    "icon": "https://images.apifyusercontent.com/Kl-IQWtC3aa1lLLvm2b8Jc7qnlLVm7o33QPBT08YJZU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItVW9qdmtoVTlTNmhOQmI5RkoteGhEWWcyMmI5Zy1nb28ucG5n.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/goo-net-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T06:49:04.343Z",
+    "modifiedAt": "2026-12-21T06:49:04.343Z"
   },
   {
     "id": "goofish-xianyu-scraper",
@@ -15407,6 +15169,30 @@
     "modifiedAt": "2026-12-14T06:22:25.365Z"
   },
   {
+    "id": "kbchachacha-scraper",
+    "title": "KB Chachacha (Korea Cars)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Korean used cars with owner changes, accident and flood flags, options and dealer contacts.",
+    "outputs": [
+      "price",
+      "mileage",
+      "owner changes",
+      "accident flag",
+      "options",
+      "dealer phone"
+    ],
+    "icon": "logo-kbchachacha.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/kbchachacha-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T09:38:35.844Z",
+    "modifiedAt": "2026-12-21T09:38:35.844Z"
+  },
+  {
     "id": "keepa-scraper",
     "title": "Keepa (Amazon price history)",
     "category": "ecommerce",
@@ -15571,6 +15357,29 @@
     "modifiedAt": "2026-12-14T11:28:14.765Z"
   },
   {
+    "id": "ksl-classifieds-scraper",
+    "title": "KSL Classifieds (Utah)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "KSL Classifieds, Cars and Jobs listings with price, GPS, page views and seller contacts.",
+    "outputs": [
+      "title",
+      "price",
+      "category",
+      "GPS",
+      "views",
+      "seller contact"
+    ],
+    "icon": "https://images.apifyusercontent.com/SYBMpw2imnzcalnDkmEsrO0Fv-Y6Ok_bQvY1tC-Xu0g/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItSkV2OVZJUXNyZjlvV2l2eEMtMzhDQlZuVlJzdy1rc2wuanBlZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/ksl-classifieds-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:23:55.029Z",
+    "modifiedAt": "2026-12-20T22:23:55.029Z"
+  },
+  {
     "id": "lacentrale-scraper",
     "title": "La Centrale (French used cars)",
     "category": "ecommerce",
@@ -15619,6 +15428,30 @@
     "modifiedAt": "2026-11-06T07:32:45.928Z"
   },
   {
+    "id": "leasebusters-scraper",
+    "title": "LeaseBusters (Canada lease takeovers)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Canadian car lease takeovers with monthly payment, months left, odometer and province.",
+    "outputs": [
+      "vehicle",
+      "monthly payment",
+      "months left",
+      "odometer",
+      "city",
+      "province"
+    ],
+    "icon": "https://images.apifyusercontent.com/RrHI_93rYQExiTK9TcpqdFxi2sj3TbDDVRAQcfsoNCs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItTzhzRnJUOHdjUlV3UE9TNlctTjZNZHk3Szk4Qy1sZWFuYnVzdGVycy5wbmc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/leasebusters-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:29:16.836Z",
+    "modifiedAt": "2026-12-20T22:29:16.836Z"
+  },
+  {
     "id": "leboncoin-scraper",
     "title": "Leboncoin.fr (any category)",
     "category": "ecommerce",
@@ -15641,6 +15474,30 @@
     "status": "public",
     "createdAt": "2026-06-10T13:50:45.802Z",
     "modifiedAt": "2026-06-11T04:06:39.006Z"
+  },
+  {
+    "id": "lento-pl-scraper",
+    "title": "Lento.pl (Poland)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "Polish classifieds with PLN price, category, city, region and photos.",
+    "outputs": [
+      "title",
+      "price",
+      "category",
+      "city",
+      "region",
+      "photos"
+    ],
+    "icon": "https://images.apifyusercontent.com/TDznmRS-gybHWqX8AoamRvoT9eKLs3rUnXn_ijtl-OU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItVHZoQXJlbGVjeER4clhMZ08tWGpTZTFUcm1uay1sZW50by53ZWJw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/lento-pl-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:30:34.535Z",
+    "modifiedAt": "2026-12-20T22:30:34.535Z"
   },
   {
     "id": "leroy-merlin-scraper",
@@ -16444,6 +16301,29 @@
     "modifiedAt": "2026-12-02T22:35:30.671Z"
   },
   {
+    "id": "partslink24-scraper",
+    "title": "Partslink24 OEM Parts",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "VIN decoding and OEM part numbers, equipment codes and catalog groups, with your own Partslink24 login.",
+    "outputs": [
+      "VIN",
+      "vehicle",
+      "part number",
+      "equipment codes",
+      "catalog group",
+      "price"
+    ],
+    "icon": "logo-partslink24.png",
+    "thumb": null,
+    "link": "https://apify.com/memo23/partslink24-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T20:54:58.838Z",
+    "modifiedAt": "2026-12-20T20:54:58.838Z"
+  },
+  {
     "id": "phillips-watch-auctions-scraper",
     "title": "Phillips Watch Auctions",
     "category": "ecommerce",
@@ -16561,6 +16441,30 @@
     "status": "public",
     "createdAt": "2026-12-06T06:45:31.793Z",
     "modifiedAt": "2026-12-06T10:16:18.664Z"
+  },
+  {
+    "id": "quoka-de-scraper",
+    "title": "Quoka.de (Germany)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify",
+      "Crawlee"
+    ],
+    "summary": "German classifieds with EUR price, coordinates, seller phone and rating, and vehicle or property specs.",
+    "outputs": [
+      "title",
+      "price",
+      "city",
+      "seller phone",
+      "rating",
+      "specs"
+    ],
+    "icon": "https://images.apifyusercontent.com/xr9NahMb6zhJ6xVRZkb-s2LQxSheeYCirLDZ1U63qaI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItV1NCUXdOeFJnVFAyZXJiYmQtVG5ualRLelE2Zy1xdW9rYS5wbmc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/quoka-de-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:13:04.335Z",
+    "modifiedAt": "2026-12-20T22:13:04.335Z"
   },
   {
     "id": "rakuten-scraper",
@@ -16932,6 +16836,29 @@
     "status": "public",
     "createdAt": "2026-12-08T18:45:00.277Z",
     "modifiedAt": "2026-12-14T11:28:10.905Z"
+  },
+  {
+    "id": "sprzedajemy-scraper",
+    "title": "Sprzedajemy.pl (Poland)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Polish classifieds and cars with price, category path, location and photos.",
+    "outputs": [
+      "title",
+      "price",
+      "category",
+      "location",
+      "description",
+      "photos"
+    ],
+    "icon": "https://images.apifyusercontent.com/gqqLg4Be_HEtUfm5xf-ZeLUNqCJS3HIov9QivU-A01A/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItWFdBS2FDNGRPVGxMS0RJNXUtUERHT0tVMkZHZC1zcHJlemVkYWplbXkucG5n.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/sprzedajemy-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:33:02.973Z",
+    "modifiedAt": "2026-12-20T22:33:02.973Z"
   },
   {
     "id": "ss-com-scraper",
@@ -17677,6 +17604,29 @@
     "modifiedAt": "2026-09-25T07:05:12.652Z"
   },
   {
+    "id": "topannonces-fr-scraper",
+    "title": "TopAnnonces.fr (France)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "French classifieds with EUR price, location, postal code and description.",
+    "outputs": [
+      "title",
+      "price",
+      "location",
+      "postal code",
+      "description",
+      "image"
+    ],
+    "icon": "https://images.apifyusercontent.com/GvlchtoCSMGi30PekTk2ndU0mlivrXRX-TMES0RsX18/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItZUtUczM1YjdmWFE3bUxPY1UtR0phSVVXZWhxQS10b3Bhbm5vbmNlcy5wbmc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/topannonces-fr-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T22:33:03.532Z",
+    "modifiedAt": "2026-12-20T22:33:03.532Z"
+  },
+  {
     "id": "trademe-nz-scraper",
     "title": "Trade Me (New Zealand)",
     "category": "ecommerce",
@@ -17722,6 +17672,29 @@
     "status": "public",
     "createdAt": "2026-07-02T14:26:29.960Z",
     "modifiedAt": "2026-07-08T16:27:55.132Z"
+  },
+  {
+    "id": "truecar-inventory-scraper",
+    "title": "TrueCar Inventory (US cars by VIN)",
+    "category": "ecommerce",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Every used car TrueCar lists in the US, by VIN, with new and removed cars between runs.",
+    "outputs": [
+      "VIN",
+      "year",
+      "make",
+      "model",
+      "trim",
+      "battery size"
+    ],
+    "icon": "https://images.apifyusercontent.com/wgd8_VCcMD0bFpnypav8zVKOVqkylfGzSuHFmS2i1S0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItWmxNWWpHTnEycWRlaWtSUHctMFZpZFBWRkt6Qi10cnVlY2FyLWxvZ28tcG5nX3NlZWtsb2dvLTQyNTA2MC5wbmc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/truecar-inventory-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T09:23:11.634Z",
+    "modifiedAt": "2026-12-21T09:23:11.634Z"
   },
   {
     "id": "tutti-ch-scraper",
@@ -23213,6 +23186,29 @@
     "modifiedAt": "2026-12-02T23:09:14.967Z"
   },
   {
+    "id": "oregon-contractors-scraper",
+    "title": "Oregon Contractor Licenses (CCB)",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Oregon contractors with bond, insurance, endorsements, phone and expiry date.",
+    "outputs": [
+      "license number",
+      "business name",
+      "bond",
+      "insurance",
+      "phone",
+      "expiry"
+    ],
+    "icon": "https://images.apifyusercontent.com/qWCe666ywyeEkwZYY5ROFsdRZ_f94yWS323w2Q8O758/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItcmU0U0p3ZWFVbU94ZmpZMXotc1ZOdmZsQ2pRSy1sb2dvXzJ4LnBuZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/oregon-contractors-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T08:33:38.566Z",
+    "modifiedAt": "2026-12-21T08:33:38.566Z"
+  },
+  {
     "id": "outbid-scraper",
     "title": "outbid.lol Pay-to-Rank Board",
     "category": "business",
@@ -24083,30 +24079,6 @@
     "modifiedAt": "2026-11-28T14:03:15.420Z"
   },
   {
-    "id": "startupfast-scraper",
-    "title": "Startup Fast Launches + Emails",
-    "category": "business",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "startupfa.st scraper — startup & product launches by category or across all 37 categories. Each project: name, tagline, website, founder email.",
-    "outputs": [
-      "name",
-      "tagline",
-      "website",
-      "category",
-      "founder",
-      "email"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-O8sFrT8wcRUwPOS6W-nWu7UXUCVu-startup.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/startupfast-scraper",
-    "status": "public",
-    "createdAt": "2026-06-23T19:48:50.962Z",
-    "modifiedAt": "2026-06-23T22:09:12.493Z"
-  },
-  {
     "id": "startup-funding-rounds",
     "title": "Startup Funding Rounds",
     "category": "business",
@@ -24364,6 +24336,29 @@
     "status": "public",
     "createdAt": "2026-11-19T07:49:48.312Z",
     "modifiedAt": "2026-11-28T14:34:57.505Z"
+  },
+  {
+    "id": "texas-tdlr-licenses-scraper",
+    "title": "Texas TDLR Licenses (93 types)",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "1M+ Texas licenses for electricians, A/C contractors, cosmetologists, tow trucks and more.",
+    "outputs": [
+      "license number",
+      "name",
+      "license type",
+      "status",
+      "city",
+      "phone"
+    ],
+    "icon": "https://images.apifyusercontent.com/HRC8zNIlU0d1U6SN1glFKvhhOnEnLYi09HzjcE6haD0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItSFBrQ01mVUNtdk1uZVV3Z2QtUjVhaGxTeGFSNC10ZGxyLmpwZWc.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/texas-tdlr-licenses-scraper",
+    "status": "public",
+    "createdAt": "2026-12-22T07:05:04.821Z",
+    "modifiedAt": "2026-12-22T07:05:04.821Z"
   },
   {
     "id": "thomasnet-scraper",
@@ -24882,6 +24877,29 @@
     "modifiedAt": "2026-06-17T20:00:43.298Z"
   },
   {
+    "id": "washington-lni-contractors-scraper",
+    "title": "Washington L&I Contractor Licenses",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Washington contractors with UBI, specialties, principals, bond, insurance and phone.",
+    "outputs": [
+      "license number",
+      "UBI",
+      "specialty",
+      "principals",
+      "bond",
+      "phone"
+    ],
+    "icon": "https://images.apifyusercontent.com/9xy8fShpGE07bi21eDmOVyItzmPhhQ8rPCKCEhwAu6g/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItOXdqaFhLaG45RVFlcG90NXUtZW5ZQ2RZOFFhNC13YXNoaW5ndG9uLmpwZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/washington-lni-contractors-scraper",
+    "status": "public",
+    "createdAt": "2026-12-22T07:06:23.421Z",
+    "modifiedAt": "2026-12-22T07:06:23.421Z"
+  },
+  {
     "id": "contact-details-scraper",
     "title": "Website Contact Details",
     "category": "business",
@@ -25069,6 +25087,29 @@
     "status": "public",
     "createdAt": "2025-02-28T09:15:45.748Z",
     "modifiedAt": "2026-05-08T16:30:15.130Z"
+  },
+  {
+    "id": "wlw-scraper",
+    "title": "WLW (DACH B2B suppliers)",
+    "category": "business",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "German, Austrian and Swiss suppliers and manufacturers with phone, website, staff count and certifications.",
+    "outputs": [
+      "company",
+      "type",
+      "address",
+      "phone",
+      "website",
+      "employees"
+    ],
+    "icon": "https://images.apifyusercontent.com/4VH9M1pgdZULj7ZGVGRUyPntbnNlAjQfrNb-fC1LK7U/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItSEJkUXVZMFF3ZDJiREdNNGEtSVIxaE9ndm5kQi13bHcud2VicA.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/wlw-scraper",
+    "status": "public",
+    "createdAt": "2026-12-20T13:53:03.543Z",
+    "modifiedAt": "2026-12-20T13:53:03.543Z"
   },
   {
     "id": "x-ads-transparency-scraper",
@@ -25451,28 +25492,6 @@
     "status": "public",
     "createdAt": "2026-07-15T08:55:36.398Z",
     "modifiedAt": "2026-07-15T10:59:58.083Z"
-  },
-  {
-    "id": "airbnb-mcp-server",
-    "title": "Airbnb MCP Server",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Hosted Airbnb MCP server for Claude, ChatGPT, Cursor and Codex: search stays and read listings.",
-    "outputs": [
-      "price",
-      "rating",
-      "listing details",
-      "availability"
-    ],
-    "icon": "https://images.apifyusercontent.com/04klYdGwfsvZ_d65Qdtp4MjdPxbiDh4BMQcBstOFBnw/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItVW9qdmtoVTlTNmhOQmI5RkotTnVMak9DYmZ2Mi1haXJibmIucG5n.webp",
-    "thumb": null,
-    "link": "https://apify.com/memo23/airbnb-mcp-server",
-    "status": "public",
-    "createdAt": "2026-11-16T08:44:13.126Z",
-    "modifiedAt": "2026-11-28T14:38:40.688Z"
   },
   {
     "id": "alltrails-scraper",
@@ -25982,30 +26001,6 @@
     "modifiedAt": "2026-11-28T14:34:50.106Z"
   },
   {
-    "id": "company-intelligence-mcp",
-    "title": "Company Intelligence MCP (for AI agents)",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "MCP"
-    ],
-    "summary": "Give your AI agent instant access to 100,000+ Crunchbase-grade company profiles and funding rounds via MCP.",
-    "outputs": [
-      "company profile",
-      "funding",
-      "people",
-      "industry",
-      "location",
-      "MCP"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-ZlMYjGNq2qdeikRPw-JLNHv6XNTF-icon.svg.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/company-intelligence-mcp",
-    "status": "public",
-    "createdAt": "2026-07-10T21:39:26.479Z",
-    "modifiedAt": "2026-07-14T20:40:51.256Z"
-  },
-  {
     "id": "container-tracking-scraper",
     "title": "Container Tracking",
     "category": "other",
@@ -26306,30 +26301,6 @@
     "modifiedAt": "2026-06-27T22:19:20.930Z"
   },
   {
-    "id": "email-mcp-server",
-    "title": "Email Finder & Verifier MCP Server",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "MCP"
-    ],
-    "summary": "Hosted email MCP server for AI agents — find company emails from a website or company name, and verify any email's deliverability.",
-    "outputs": [
-      "email",
-      "verify",
-      "domain",
-      "role",
-      "status",
-      "MCP"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-re4SJweaUmOxfjY1z-AKQzaxtpqu-email-mcp-server-logo_2x.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/email-mcp-server",
-    "status": "public",
-    "createdAt": "2026-07-13T15:52:35.723Z",
-    "modifiedAt": "2026-07-13T19:21:43.290Z"
-  },
-  {
     "id": "espn-scraper",
     "title": "ESPN (scores, odds, injuries)",
     "category": "other",
@@ -26374,6 +26345,29 @@
     "status": "public",
     "createdAt": "2026-07-30T14:23:34.241Z",
     "modifiedAt": "2026-07-30T14:25:50.948Z"
+  },
+  {
+    "id": "eu-dividends-scraper",
+    "title": "European Stock Dividends",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Dividend history, ex-dividend dates and yield for stocks in eight European indexes.",
+    "outputs": [
+      "ticker",
+      "ex-date",
+      "amount",
+      "annual dividend",
+      "frequency",
+      "yield"
+    ],
+    "icon": "https://images.apifyusercontent.com/gf90Oki-tAEucUU_cCznDvh7dfjeY8MGWqIN0jxoeSE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItUjJxaUpXZEFaNENNYUtxRjUtUGJtNTJZa1pxQy1sb2dvXzJ4LnBuZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/eu-dividends-scraper",
+    "status": "public",
+    "createdAt": "2026-12-22T07:07:46.370Z",
+    "modifiedAt": "2026-12-22T07:07:46.370Z"
   },
   {
     "id": "favicon-logo-extractor",
@@ -27888,30 +27882,6 @@
     "modifiedAt": "2026-12-02T23:14:17.682Z"
   },
   {
-    "id": "reviews-mcp-server",
-    "title": "Reviews MCP Server (for AI agents)",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "MCP"
-    ],
-    "summary": "Hosted voice-of-customer MCP server — search companies, read real Trustpilot review texts, and pull cross-platform ratings.",
-    "outputs": [
-      "reviews",
-      "rating",
-      "Trustpilot",
-      "App Store",
-      "Play",
-      "MCP"
-    ],
-    "icon": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/ngn8vRESTkseyWE6p-actor-XswJhU6yqEitaBYN0-m6uigCX1Sn-reviews-mcp-server-logo_2x.png",
-    "thumb": null,
-    "link": "https://apify.com/memo23/reviews-mcp-server",
-    "status": "public",
-    "createdAt": "2026-07-13T15:59:54.737Z",
-    "modifiedAt": "2026-07-13T19:18:02.839Z"
-  },
-  {
     "id": "rome2rio-scraper",
     "title": "Rome2Rio",
     "category": "other",
@@ -28120,6 +28090,29 @@
     "modifiedAt": "2026-12-13T07:14:19.338Z"
   },
   {
+    "id": "sixt-car-rental-scraper",
+    "title": "Sixt Car Rental Prices",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "Sixt rental offers worldwide with daily and total price, pay now or later, mileage and deposit.",
+    "outputs": [
+      "car group",
+      "daily price",
+      "total price",
+      "mileage",
+      "deposit",
+      "branch"
+    ],
+    "icon": "https://images.apifyusercontent.com/vnzMn8G2UKrI3KYenhBdvfBlaU4QiEN_fNkWsEm9Bh8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3Itb2N0eWtkTUN2c2ZYejhkSlAtU1Awb05ybzB5di1zaXh0LnBuZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/sixt-car-rental-scraper",
+    "status": "public",
+    "createdAt": "2026-12-22T07:08:57.087Z",
+    "modifiedAt": "2026-12-22T07:08:57.087Z"
+  },
+  {
     "id": "skiplagged-scraper",
     "title": "Skiplagged (flights + hotels)",
     "category": "other",
@@ -28166,27 +28159,6 @@
     "status": "public",
     "createdAt": "2026-10-26T16:31:11.943Z",
     "modifiedAt": "2026-11-08T10:20:45.381Z"
-  },
-  {
-    "id": "skyscanner-mcp-server",
-    "title": "Skyscanner MCP Server",
-    "category": "other",
-    "tech": [
-      "Apify",
-      "Crawlee"
-    ],
-    "summary": "Hosted Skyscanner MCP server for Claude, ChatGPT, Cursor and Codex: live flight prices and cheapest destinations.",
-    "outputs": [
-      "flight price",
-      "cheapest destinations",
-      "airports"
-    ],
-    "icon": "https://images.apifyusercontent.com/SQ8Jq5KC0pspAPV8E07-MhEHcXNMSb3yRlK1nWn-0RY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItY0Q5YkU3c3lmU2dTTGt3Y1UteVNZRVNSWXhocC1za3lzY2FubmVyLnBuZw.webp",
-    "thumb": null,
-    "link": "https://apify.com/memo23/skyscanner-mcp-server",
-    "status": "public",
-    "createdAt": "2026-11-16T08:44:23.411Z",
-    "modifiedAt": "2026-11-28T14:38:42.629Z"
   },
   {
     "id": "skyscanner-scraper",
@@ -29153,6 +29125,29 @@
     "status": "public",
     "createdAt": "2026-12-09T14:02:06.857Z",
     "modifiedAt": "2026-12-14T11:28:20.133Z"
+  },
+  {
+    "id": "world-bank-procurement-scraper",
+    "title": "World Bank Procurement",
+    "category": "other",
+    "tech": [
+      "Apify"
+    ],
+    "summary": "World Bank tenders, procurement notices and contract awards with deadlines, buyer contacts and amounts.",
+    "outputs": [
+      "notice",
+      "country",
+      "deadline",
+      "buyer contact",
+      "award amount",
+      "method"
+    ],
+    "icon": "https://images.apifyusercontent.com/Gg9sf3Dpzn0XPBUVM6kfAZWkqUkDJkZjYhlqiW_5rPQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vbmduOHZSRVNUa3NleVdFNnAtYWN0b3ItY0Q5YkU3c3lmU2dTTGt3Y1UtVVp1ZWlKVldoZC1sb2dvXzJ4LnBuZw.webp",
+    "thumb": null,
+    "link": "https://apify.com/memo23/world-bank-procurement-scraper",
+    "status": "public",
+    "createdAt": "2026-12-21T08:34:53.271Z",
+    "modifiedAt": "2026-12-21T08:34:53.271Z"
   },
   {
     "id": "world-happiness-report",
