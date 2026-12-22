@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081629"/>
+      <stop offset="52%" stop-color="#0E2847"/>
+      <stop offset="100%" stop-color="#071923"/>
+    </linearGradient>
+
+    <linearGradient id="goldEmerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#143254"/>
+      <stop offset="100%" stop-color="#0D223A"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#030A14" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="pillShadow" x="-10%" y="-20%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#030A14" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- Subtle civic ledger grid -->
+  <g stroke="#295280" stroke-opacity="0.16" stroke-width="1">
+    <line x1="0" y1="180" x2="1600" y2="180"/>
+    <line x1="0" y1="360" x2="1600" y2="360"/>
+    <line x1="0" y1="540" x2="1600" y2="540"/>
+    <line x1="0" y1="720" x2="1600" y2="720"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <rect x="0" y="0" width="1600" height="8" fill="url(#goldEmerald)"/>
+
+  <!-- Header -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="96" y="70" width="374" height="38" rx="19" fill="#133357" stroke="#2F6296" stroke-width="1.5"/>
+    <polygon points="122,80 124.7,86.6 131.8,87.1 126.3,91.7 128.1,98.6 122,94.7 115.9,98.6 117.7,91.7 112.2,87.1 119.3,86.6" fill="#FBBF24"/>
+    <text x="142" y="95" font-size="16" font-weight="700" fill="#FDE68A" letter-spacing="1.2">CO · CT · NY · OR · TX REGISTRIES</text>
+
+    <text x="96" y="174" font-size="52" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">
+      US New Business Filings Scraper
+    </text>
+    <text x="96" y="222" font-size="25" font-weight="400" fill="#B7CDE6">
+      Pull daily new LLC, corporation, LP, and nonprofit leads across 5 states in one unified schema
+    </text>
+  </g>
+
+  <!-- Step arrows -->
+  <g stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="406" y1="470" x2="442" y2="470"/>
+    <polyline points="432,458 444,470 432,482"/>
+
+    <line x1="774" y1="470" x2="810" y2="470"/>
+    <polyline points="800,458 812,470 800,482"/>
+
+    <line x1="1142" y1="470" x2="1178" y2="470"/>
+    <polyline points="1168,458 1180,470 1168,482"/>
+  </g>
+
+  <!-- 4 Cards -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <g filter="url(#cardShadow)">
+      <rect x="96" y="286" width="302" height="368" rx="22" fill="url(#cardBg)" stroke="#2A5380" stroke-width="2"/>
+      <rect x="96" y="286" width="302" height="8" rx="4" fill="#F59E0B"/>
+      <circle cx="146" cy="346" r="24" fill="#1B426E"/>
+      <text x="146" y="354" text-anchor="middle" font-size="22" font-weight="800" fill="#FDE68A">1</text>
+
+      <rect x="304" y="324" width="60" height="44" rx="10" fill="#1B426E"/>
+      <line x1="316" y1="338" x2="352" y2="338" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+      <line x1="322" y1="348" x2="346" y2="348" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round"/>
+      <line x1="328" y1="358" x2="340" y2="358" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+
+      <text x="122" y="422" font-size="24" font-weight="700" fill="#FFFFFF">Set States &amp; Filters</text>
+      <text x="122" y="464" font-size="18" fill="#C6D9ED">Pick any mix of CO, CT, NY,</text>
+      <text x="122" y="492" font-size="18" fill="#C6D9ED">OR, and TX, plus entity type,</text>
+      <text x="122" y="520" font-size="18" fill="#C6D9ED">keyword, city, ZIP, or window.</text>
+
+      <rect x="122" y="556" width="250" height="68" rx="12" fill="#091729" stroke="#244870" stroke-width="1.5"/>
+      <text x="140" y="584" font-size="15" font-weight="600" fill="#FDE68A">Rolling lead window:</text>
+      <text x="140" y="608" font-size="15" fill="#E3EDF8">daysBack: 1, 7, 30, or custom</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g filter="url(#cardShadow)">
+      <rect x="464" y="286" width="302" height="368" rx="22" fill="url(#cardBg)" stroke="#2A5380" stroke-width="2"/>
+      <rect x="464" y="286" width="302" height="8" rx="4" fill="#10B981"/>
+      <circle cx="514" cy="346" r="24" fill="#1B426E"/>
+      <text x="514" y="354" text-anchor="middle" font-size="22" font-weight="800" fill="#6EE7B7">2</text>
+
+      <rect x="672" y="324" width="60" height="44" rx="10" fill="#1B426E"/>
+      <rect x="684" y="334" width="36" height="8" rx="4" fill="#FDE68A"/>
+      <rect x="684" y="347" width="24" height="7" rx="3" fill="#6EE7B7"/>
+      <circle cx="716" cy="354" r="7" fill="#10B981"/>
+
+      <text x="490" y="422" font-size="25" font-weight="700" fill="#FFFFFF">Collect Fresh Filings</text>
+      <text x="490" y="464" font-size="18" fill="#C6D9ED">Pulls newest active filings</text>
+      <text x="490" y="492" font-size="18" fill="#C6D9ED">from 13.9M+ state registry</text>
+      <text x="490" y="520" font-size="18" fill="#C6D9ED">records, newest first.</text>
+
+      <rect x="490" y="556" width="250" height="68" rx="12" fill="#091729" stroke="#244870" stroke-width="1.5"/>
+      <text x="508" y="584" font-size="15" font-weight="600" fill="#6EE7B7">Balanced sampling:</text>
+      <text x="508" y="608" font-size="15" fill="#E3EDF8">Covers every selected state</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g filter="url(#cardShadow)">
+      <rect x="832" y="286" width="302" height="368" rx="22" fill="url(#cardBg)" stroke="#2A5380" stroke-width="2"/>
+      <rect x="832" y="286" width="302" height="8" rx="4" fill="#60A5FA"/>
+      <circle cx="882" cy="346" r="24" fill="#1B426E"/>
+      <text x="882" y="354" text-anchor="middle" font-size="22" font-weight="800" fill="#93C5FD">3</text>
+
+      <rect x="1040" y="324" width="60" height="44" rx="10" fill="#1B426E"/>
+      <path d="M1070 331 L1086 337 V348 C1086 356 1079 361 1070 364 C1061 361 1054 356 1054 348 V337 Z" fill="#10B981"/>
+      <polyline points="1063,347 1068,352 1078,342" fill="none" stroke="#081629" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="858" y="422" font-size="25" font-weight="700" fill="#FFFFFF">One Unified Schema</text>
+      <text x="858" y="464" font-size="18" fill="#C6D9ED">Standardizes LLC, Corp, LP,</text>
+      <text x="858" y="492" font-size="18" fill="#C6D9ED">and Nonprofit types, ISO</text>
+      <text x="858" y="520" font-size="18" fill="#C6D9ED">dates, addresses, and agents.</text>
+
+      <rect x="858" y="556" width="250" height="68" rx="12" fill="#091729" stroke="#244870" stroke-width="1.5"/>
+      <text x="876" y="584" font-size="15" font-weight="600" fill="#93C5FD">Clean deduplication:</text>
+      <text x="876" y="608" font-size="15" fill="#E3EDF8">Unique state + entity ID</text>
+    </g>
+
+    <!-- Card 4 -->
+    <g filter="url(#cardShadow)">
+      <rect x="1200" y="286" width="304" height="368" rx="22" fill="url(#cardBg)" stroke="#2A5380" stroke-width="2"/>
+      <rect x="1200" y="286" width="304" height="8" rx="4" fill="#FBBF24"/>
+      <circle cx="1250" cy="346" r="24" fill="#1B426E"/>
+      <text x="1250" y="354" text-anchor="middle" font-size="22" font-weight="800" fill="#FDE68A">4</text>
+
+      <rect x="1410" y="324" width="60" height="44" rx="10" fill="#1B426E"/>
+      <line x1="1440" y1="333" x2="1440" y2="352" stroke="#FDE68A" stroke-width="4" stroke-linecap="round"/>
+      <polyline points="1431,345 1440,354 1449,345" fill="none" stroke="#FDE68A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="1424" y1="360" x2="1456" y2="360" stroke="#6EE7B7" stroke-width="3.5" stroke-linecap="round"/>
+
+      <text x="1226" y="422" font-size="25" font-weight="700" fill="#FFFFFF">Export &amp; Automate</text>
+      <text x="1226" y="464" font-size="18" fill="#C6D9ED">Download JSON, CSV, or</text>
+      <text x="1226" y="492" font-size="18" fill="#C6D9ED">Excel, or schedule daily</text>
+      <text x="1226" y="520" font-size="18" fill="#C6D9ED">lead feeds into your CRM.</text>
+
+      <rect x="1226" y="556" width="252" height="68" rx="12" fill="#091729" stroke="#244870" stroke-width="1.5"/>
+      <text x="1244" y="584" font-size="15" font-weight="600" fill="#FBBF24">Predictable pricing:</text>
+      <text x="1244" y="608" font-size="15" fill="#E3EDF8">Pay only for saved filings</text>
+    </g>
+  </g>
+
+  <!-- Feature pills -->
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" filter="url(#pillShadow)">
+    <rect x="96" y="716" width="320" height="72" rx="16" fill="#112B4A" stroke="#27507D" stroke-width="1.5"/>
+    <text x="256" y="747" text-anchor="middle" font-size="14" font-weight="700" fill="#FDE68A" letter-spacing="0.8">TOTAL COVERAGE</text>
+    <text x="256" y="772" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">13.9M+ Filing Records</text>
+
+    <rect x="458" y="716" width="320" height="72" rx="16" fill="#112B4A" stroke="#27507D" stroke-width="1.5"/>
+    <text x="618" y="747" text-anchor="middle" font-size="14" font-weight="700" fill="#6EE7B7" letter-spacing="0.8">FRESH VOLUME</text>
+    <text x="618" y="772" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">70,000+ New / 30 Days</text>
+
+    <rect x="820" y="716" width="320" height="72" rx="16" fill="#112B4A" stroke="#27507D" stroke-width="1.5"/>
+    <text x="980" y="747" text-anchor="middle" font-size="14" font-weight="700" fill="#93C5FD" letter-spacing="0.8">STATES INCLUDED</text>
+    <text x="980" y="772" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">5 States, 1 Schema</text>
+
+    <rect x="1182" y="716" width="322" height="72" rx="16" fill="#112B4A" stroke="#27507D" stroke-width="1.5"/>
+    <text x="1343" y="747" text-anchor="middle" font-size="14" font-weight="700" fill="#FBBF24" letter-spacing="0.8">READY TO RUN</text>
+    <text x="1343" y="772" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">No Login or API Key Needed</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="1504" y="846" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#7D9EC7">
+    memo23 / us-new-business-filings-scraper
+  </text>
+  <text x="96" y="846" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#7D9EC7">
+    Public US state business entity registries only
+  </text>
+</svg>
